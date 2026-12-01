@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-11-30T22:32";
+const ACTUALIZADO = "2026-12-01T11:48";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -7092,7 +7092,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-11-29T08:46"
+  "descargado": "2026-12-01T11:46"
  },
  {
   "id": "cadete-a",
@@ -8436,7 +8436,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-11-30T00:12"
+  "descargado": "2026-12-01T11:47"
  },
  {
   "id": "infantil-a",
@@ -10542,7 +10542,7 @@ const EQUIPOS = [
    "Gael Darriba Pérez": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-11-30T00:11"
+  "descargado": "2026-12-01T11:47"
  },
  {
   "id": "prebenjamin-a",
@@ -10585,17 +10585,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.F. OZACESURAS",
-    "pts": 18,
-    "pj": 7,
-    "g": 6,
-    "e": 0,
-    "p": 1,
-    "gf": 15,
-    "gc": 6,
-    "propio": false
-   },
-   {
     "equipo": "MARINO C.F.",
     "pts": 19,
     "pj": 8,
@@ -10618,6 +10607,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.F. OZACESURAS",
+    "pts": 18,
+    "pj": 8,
+    "g": 6,
+    "e": 0,
+    "p": 2,
+    "gf": 16,
+    "gc": 8,
+    "propio": false
+   },
+   {
     "equipo": "ATLETICO SAN PEDRO",
     "pts": 16,
     "pj": 8,
@@ -10630,13 +10630,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "SAN TIRSO S.D.",
-    "pts": 10,
-    "pj": 7,
-    "g": 3,
+    "pts": 13,
+    "pj": 8,
+    "g": 4,
     "e": 1,
     "p": 3,
-    "gf": 11,
-    "gc": 10,
+    "gf": 13,
+    "gc": 11,
     "propio": false
    },
    {
@@ -11211,7 +11211,7 @@ const EQUIPOS = [
    "Dame Seck": 12,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-11-30T00:11"
+  "descargado": "2026-12-01T11:47"
  },
  {
   "id": "infantil-a-fem",
@@ -11763,7 +11763,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-11-30T00:12"
+  "descargado": "2026-12-01T11:47"
  },
  {
   "id": "senior-c-fem",
@@ -12650,7 +12650,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-11-30T08:17"
+  "descargado": "2026-12-01T11:48"
  },
  {
   "id": "veteranos-a",
