@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-05T09:03";
+const ACTUALIZADO = "2026-12-05T17:59";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1592,7 +1592,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-05T00:57"
+  "descargado": "2026-12-05T17:58"
  },
  {
   "id": "senior-b",
@@ -2990,7 +2990,7 @@ const EQUIPOS = [
    "Stiven González Del Rosario": 23,
    "Brian Barbeito Díaz": 24
   },
-  "descargado": "2026-12-05T00:57"
+  "descargado": "2026-12-05T17:59"
  },
  {
   "id": "senior-a-fem",
@@ -10541,7 +10541,7 @@ const EQUIPOS = [
    "Gael Darriba Pérez": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-03T13:23"
+  "descargado": "2026-12-05T17:57"
  },
  {
   "id": "prebenjamin-a",
@@ -10912,14 +10912,14 @@ const EQUIPOS = [
    "ATL. CERCEDENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000892398_escudo_en_negro.jpg",
    "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
    "MARINO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801995_Escudo_Marino_en_color.jpg",
-   "C.F. OZACESURAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001117000_ESCUDO_BUENO_RECTIFICADO.jpg",
-   "S.E. ABELLA S.D.E C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000871758_ESCUDO.JPG",
    "U.D.J. ALMEIRAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000809377_IMG-20191007-WA0003.jpg",
    "ATLETICO SAN PEDRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
    "A.D. CRISTO REY": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001837770_ESCUDO_NARANJA_SIN_FONDO.png",
    "ONCE CABALLEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
    "U.D. PAIOSACO H.AÑON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
-   "SAN TIRSO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000916862_ESCUDO_20_21.jpg"
+   "SAN TIRSO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000916862_ESCUDO_20_21.jpg",
+   "C.F. OZACESURAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001117000_ESCUDO_BUENO_RECTIFICADO.jpg",
+   "S.E. ABELLA S.D.E C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000871758_ESCUDO.JPG"
   },
   "actas": {
    "1": {
@@ -11210,7 +11210,7 @@ const EQUIPOS = [
    "Dame Seck": 12,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-03T13:23"
+  "descargado": "2026-12-05T17:57"
  },
  {
   "id": "infantil-a-fem",
@@ -11761,7 +11761,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-05T00:56"
+  "descargado": "2026-12-05T17:58"
  },
  {
   "id": "senior-c-fem",
@@ -12648,7 +12648,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-05T00:56"
+  "descargado": "2026-12-05T17:58"
  },
  {
   "id": "veteranos-a",
