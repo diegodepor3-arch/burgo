@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-03T13:23";
+const ACTUALIZADO = "2026-12-05T00:58";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -19,6 +19,7 @@ const EQUIPOS = [
    "Carlos Ferreiro Corujo",
    "Óscar García Gende",
    "Pablo Gestal Santiso",
+   "Hugo Gómez Soto",
    "Javier Liñares Rodríguez",
    "Martín López Lodeiro",
    "Pablo Méndez Amor",
@@ -1591,7 +1592,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-02T10:49"
+  "descargado": "2026-12-05T00:57"
  },
  {
   "id": "senior-b",
@@ -1612,7 +1613,6 @@ const EQUIPOS = [
    "Antón Fachal Alonso",
    "Daniel García Bello",
    "Nicolás Gestal Mazorra",
-   "Hugo Gómez Soto",
    "Ronal Alexis Gómez Vergara",
    "Stiven González Del Rosario",
    "Daniel González Rodrigues",
@@ -2990,7 +2990,7 @@ const EQUIPOS = [
    "Stiven González Del Rosario": 23,
    "Brian Barbeito Díaz": 24
   },
-  "descargado": "2026-12-02T10:50"
+  "descargado": "2026-12-05T00:57"
  },
  {
   "id": "senior-a-fem",
@@ -3955,7 +3955,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 31,
    "Tamara Fuentes Rabuñal": 32
   },
-  "descargado": "2026-12-02T10:50"
+  "descargado": "2026-12-05T00:58"
  },
  {
   "id": "juvenil-a",
@@ -11221,7 +11221,6 @@ const EQUIPOS = [
   "liga": "Liga Galega Infantil Femenina",
   "urlFederacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=17709716",
   "plantilla": [
-   "Carlota Abad Medrano",
    "Emma Álvarez",
    "Sara Bravo Rojas",
    "Leire Calvo Tubio",
@@ -11762,7 +11761,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-01T11:47"
+  "descargado": "2026-12-05T00:56"
  },
  {
   "id": "senior-c-fem",
@@ -12261,10 +12260,10 @@ const EQUIPOS = [
    "RELÁMPAGO S. D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
    "CARNOEDO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000958843_ProfilePhoto.jpgCARNOEDO.jpg",
    "S.D. TORDOIA \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803585_Escudo_Dolmen.JPG",
-   "CLUB XUVENTUDE DORNEDA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000936253_IMG_20210818_121012.jpg",
-   "MESOIRO F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001114304_escudo.jpg",
    "C. D. OBRERO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000600215_LOGO_OBRERO.jpg",
-   "DEPORTIVO ORZÁN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001623837_RANSPARENTE.png"
+   "DEPORTIVO ORZÁN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001623837_RANSPARENTE.png",
+   "CLUB XUVENTUDE DORNEDA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000936253_IMG_20210818_121012.jpg",
+   "MESOIRO F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001114304_escudo.jpg"
   },
   "actas": {
    "1": {
@@ -12649,7 +12648,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-01T11:48"
+  "descargado": "2026-12-05T00:56"
  },
  {
   "id": "veteranos-a",
@@ -13734,6 +13733,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-02T10:49"
+  "descargado": "2026-12-05T00:57"
  }
 ];
