@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-05T00:58";
+const ACTUALIZADO = "2026-12-05T09:03";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -4443,8 +4443,6 @@ const EQUIPOS = [
   "competicion": "Juvenil - Primeira Futgal · A Coruña | 1ª Futgal | Grupo Unico",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=26992198&codcompeticion=26992193",
   "escudos": {
-   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "U.D. PAIOSACO- H. AÑON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
    "U.D. CARRAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001484347_Carral.jpg",
    "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
    "SADA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
@@ -4455,6 +4453,8 @@ const EQUIPOS = [
    "A.D. CULLEREDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
    "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
    "SPORTING MEICENDE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001010506_ESCUDO_SP.MEICENDE___GRANDE_.jpg",
+   "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
+   "U.D. PAIOSACO- H. AÑON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
    "ATLETICO ARTEIXO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001414249_Escudo_Arteixo.png",
    "BETANZOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000665955_Escudo_DEFINITIVO.jpg",
    "SDC ORDENES": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000914840_SDC__rdenes_Escudo.jpg",
@@ -5274,7 +5274,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-03T13:21"
+  "descargado": "2026-12-05T09:02"
  },
  {
   "id": "juvenil-b",
@@ -6462,7 +6462,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-03T13:22"
+  "descargado": "2026-12-05T09:02"
  },
  {
   "id": "cadete-a-fem",
@@ -7092,7 +7092,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-03T13:22"
+  "descargado": "2026-12-05T09:02"
  },
  {
   "id": "cadete-a",
@@ -8436,7 +8436,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-03T13:22"
+  "descargado": "2026-12-05T09:03"
  },
  {
   "id": "infantil-a",
@@ -8555,13 +8555,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "OZA JUVENIL S.D. \"B\"",
-    "pts": 15,
-    "pj": 9,
-    "g": 5,
+    "pts": 18,
+    "pj": 10,
+    "g": 6,
     "e": 0,
     "p": 4,
-    "gf": 34,
-    "gc": 21,
+    "gf": 49,
+    "gc": 25,
     "propio": false
    },
    {
@@ -8600,12 +8600,12 @@ const EQUIPOS = [
    {
     "equipo": "SANTA MARIA DEL MAR",
     "pts": 9,
-    "pj": 9,
+    "pj": 10,
     "g": 3,
     "e": 0,
-    "p": 6,
-    "gf": 22,
-    "gc": 38,
+    "p": 7,
+    "gf": 26,
+    "gc": 53,
     "propio": false
    },
    {
@@ -9450,7 +9450,7 @@ const EQUIPOS = [
    "Juan Gabriel Pereira Pérez": 21,
    "Tizziano Valentino Castiglioni Colina": 22
   },
-  "descargado": "2026-12-02T10:50"
+  "descargado": "2026-12-05T09:01"
  },
  {
   "id": "alevin-a",
@@ -9983,7 +9983,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-02T10:51"
+  "descargado": "2026-12-05T09:02"
  },
  {
   "id": "benjamin-a",
