@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-06T00:03";
+const ACTUALIZADO = "2026-12-06T07:30";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1592,7 +1592,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-05T17:58"
+  "descargado": "2026-12-06T07:30"
  },
  {
   "id": "senior-b",
@@ -7092,7 +7092,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-05T09:02"
+  "descargado": "2026-12-06T07:28"
  },
  {
   "id": "cadete-a",
@@ -8436,7 +8436,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-05T09:03"
+  "descargado": "2026-12-06T07:29"
  },
  {
   "id": "infantil-a",
@@ -9983,7 +9983,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-05T09:02"
+  "descargado": "2026-12-06T07:29"
  },
  {
   "id": "benjamin-a",
@@ -10541,7 +10541,7 @@ const EQUIPOS = [
    "Gael Darriba Pérez": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-05T17:57"
+  "descargado": "2026-12-06T07:29"
  },
  {
   "id": "prebenjamin-a",
@@ -11210,7 +11210,7 @@ const EQUIPOS = [
    "Dame Seck": 12,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-05T17:57"
+  "descargado": "2026-12-06T07:30"
  },
  {
   "id": "infantil-a-fem",
