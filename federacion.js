@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-05T17:59";
+const ACTUALIZADO = "2026-12-06T00:03";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3955,7 +3955,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 31,
    "Tamara Fuentes Rabuñal": 32
   },
-  "descargado": "2026-12-05T00:58"
+  "descargado": "2026-12-06T00:02"
  },
  {
   "id": "juvenil-a",
@@ -5274,7 +5274,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-05T09:02"
+  "descargado": "2026-12-06T00:02"
  },
  {
   "id": "juvenil-b",
@@ -6462,7 +6462,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-05T09:02"
+  "descargado": "2026-12-06T00:03"
  },
  {
   "id": "cadete-a-fem",
@@ -9450,7 +9450,7 @@ const EQUIPOS = [
    "Juan Gabriel Pereira Pérez": 21,
    "Tizziano Valentino Castiglioni Colina": 22
   },
-  "descargado": "2026-12-05T09:01"
+  "descargado": "2026-12-06T00:02"
  },
  {
   "id": "alevin-a",
@@ -12692,35 +12692,35 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "SADA F.C. A NOSA VIÑA",
-    "pts": 26,
-    "pj": 11,
-    "g": 8,
+    "pts": 29,
+    "pj": 12,
+    "g": 9,
     "e": 2,
     "p": 1,
-    "gf": 38,
-    "gc": 13,
+    "gf": 43,
+    "gc": 17,
     "propio": false
    },
    {
     "equipo": "CEDEIRA S.D.",
-    "pts": 25,
-    "pj": 11,
+    "pts": 26,
+    "pj": 12,
     "g": 8,
-    "e": 1,
+    "e": 2,
     "p": 2,
-    "gf": 30,
-    "gc": 20,
+    "gf": 33,
+    "gc": 23,
     "propio": false
    },
    {
     "equipo": "U.D. PAIOSACO H.AÑON",
     "pts": 24,
-    "pj": 11,
+    "pj": 12,
     "g": 7,
     "e": 3,
-    "p": 1,
-    "gf": 37,
-    "gc": 19,
+    "p": 2,
+    "gf": 41,
+    "gc": 24,
     "propio": false
    },
    {
@@ -12735,14 +12735,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "U.D. NARAHIO",
-    "pts": 21,
-    "pj": 11,
-    "g": 6,
-    "e": 3,
-    "p": 2,
-    "gf": 28,
-    "gc": 13,
+    "equipo": "XUVENTUDE DORNEDA",
+    "pts": 22,
+    "pj": 12,
+    "g": 7,
+    "e": 1,
+    "p": 4,
+    "gf": 29,
+    "gc": 31,
     "propio": false
    },
    {
@@ -12757,22 +12757,22 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "XUVENTUDE DORNEDA",
+    "equipo": "U.D. NARAHIO",
     "pts": 21,
     "pj": 11,
-    "g": 7,
-    "e": 0,
-    "p": 4,
-    "gf": 26,
-    "gc": 28,
+    "g": 6,
+    "e": 3,
+    "p": 2,
+    "gf": 28,
+    "gc": 13,
     "propio": false
    },
    {
     "equipo": "SPORTING BURGO",
-    "pts": 16,
-    "pj": 11,
+    "pts": 17,
+    "pj": 12,
     "g": 5,
-    "e": 1,
+    "e": 2,
     "p": 5,
     "gf": 25,
     "gc": 30,
@@ -12780,10 +12780,10 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.C.D. CURTIS",
-    "pts": 13,
-    "pj": 11,
+    "pts": 14,
+    "pj": 12,
     "g": 3,
-    "e": 4,
+    "e": 5,
     "p": 4,
     "gf": 17,
     "gc": 19,
@@ -12792,12 +12792,12 @@ const EQUIPOS = [
    {
     "equipo": "SAN MARTIÑO S.D.",
     "pts": 13,
-    "pj": 11,
+    "pj": 12,
     "g": 4,
     "e": 1,
-    "p": 6,
-    "gf": 18,
-    "gc": 27,
+    "p": 7,
+    "gf": 19,
+    "gc": 30,
     "propio": false
    },
    {
@@ -12812,25 +12812,25 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "OZA DE LOS RÍOS",
-    "pts": 9,
-    "pj": 11,
+    "equipo": "CAMPANAL DE LOUREDA F. C.",
+    "pts": 12,
+    "pj": 12,
     "g": 3,
-    "e": 0,
-    "p": 8,
-    "gf": 16,
-    "gc": 32,
+    "e": 3,
+    "p": 6,
+    "gf": 22,
+    "gc": 28,
     "propio": false
    },
    {
-    "equipo": "CAMPANAL DE LOUREDA F. C.",
-    "pts": 9,
-    "pj": 11,
-    "g": 2,
-    "e": 3,
-    "p": 6,
-    "gf": 21,
-    "gc": 28,
+    "equipo": "OZA DE LOS RÍOS",
+    "pts": 12,
+    "pj": 12,
+    "g": 4,
+    "e": 0,
+    "p": 8,
+    "gf": 19,
+    "gc": 33,
     "propio": false
    },
    {
@@ -12847,12 +12847,12 @@ const EQUIPOS = [
    {
     "equipo": "SPORTING CAMBRE AS TRAVESAS",
     "pts": 7,
-    "pj": 11,
+    "pj": 12,
     "g": 2,
     "e": 1,
-    "p": 8,
+    "p": 9,
     "gf": 10,
-    "gc": 28,
+    "gc": 29,
     "propio": false
    },
    {
@@ -12973,8 +12973,8 @@ const EQUIPOS = [
     "hora": "18:45",
     "local": false,
     "rival": "C.C.D. CURTIS",
-    "resultado": "",
-    "campo": "Novo ( Curtis )"
+    "resultado": "0-0",
+    "campo": ""
    },
    {
     "jornada": 13,
@@ -12983,7 +12983,7 @@ const EQUIPOS = [
     "local": true,
     "rival": "CLUB DEPORTIVO NARON SILVER CATERING",
     "resultado": "",
-    "campo": ""
+    "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
    },
    {
     "jornada": 14,
@@ -13142,22 +13142,22 @@ const EQUIPOS = [
   "competicion": "Veteranos - Primera Galicia · A Coruña | 1ª División Veteranos",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=28251751&codcompeticion=26991153",
   "escudos": {
-   "SPORTING CAMBRE AS TRAVESAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "CAMPANAL DE LOUREDA F. C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001112484_IMG_20211103_WA0001.jpg",
-   "XUVENTUDE DORNEDA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000936253_IMG_20210818_121012.jpg",
-   "CEDEIRA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000918775_Escudo_Cedeira1.jpg",
    "OZA DE LOS RÍOS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001608780_000_Escudo.jpg",
-   "SAN MARTIÑO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806697_Escudo_Sanma.jpg",
-   "C.C.D. CURTIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940968_20211003_102818.jpg",
-   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
    "SADA F.C. A NOSA VIÑA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
-   "U.D. PAIOSACO H.AÑON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
+   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
    "CLUB DEPORTIVO NARON SILVER CATERING": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000605087_C.D_Naron.png",
-   "U.D. NARAHIO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818218_ESCUDO.png",
-   "PORTAZGO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801957_19700101_010000_1573847035.jpg",
+   "BETANZOS NORTE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000644575_Sin_titulo-1.jpg",
+   "XUVENTUDE DORNEDA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000936253_IMG_20210818_121012.jpg",
+   "SAN MARTIÑO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806697_Escudo_Sanma.jpg",
+   "CEDEIRA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000918775_Escudo_Cedeira1.jpg",
+   "U.D. PAIOSACO H.AÑON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0012024828_escudo_66px.png",
+   "C.C.D. CURTIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940968_20211003_102818.jpg",
    "C.D. SIGRAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000806749_Veteranos_del_sigras__20190918_001525.jpg",
    "LICEO DE MONELOS S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000884334_liceo_monelos_1.png",
-   "BETANZOS NORTE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000644575_Sin_titulo-1.jpg"
+   "U.D. NARAHIO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000818218_ESCUDO.png",
+   "SPORTING CAMBRE AS TRAVESAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
+   "CAMPANAL DE LOUREDA F. C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001112484_IMG_20211103_WA0001.jpg",
+   "PORTAZGO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801957_19700101_010000_1573847035.jpg"
   },
   "actas": {
    "4": {
@@ -13705,34 +13705,79 @@ const EQUIPOS = [
     "c": [],
     "rm": {},
     "id": "1478289"
+   },
+   "12": {
+    "t": [
+     "Alejandro Rodríguez Parada",
+     "Evaristo Lareo Arias",
+     "Fernando Montans Fresco",
+     "David Nuñez Prieto",
+     "Marcos Barral Taboas",
+     "Javier Rodríguez Giao",
+     "Juan M Uzal Golpe",
+     "Senar A Fernández García",
+     "Rubén Sabio Sánchez",
+     "Carlos E Liñares Gestal",
+     "Miguel José Veas Pérez De Tudela Rodríguez"
+    ],
+    "s": [
+     "Óscar García Torreiro",
+     "German Abuin Rodríguez",
+     "Ramiro García Ramos"
+    ],
+    "e": [],
+    "g": {},
+    "a": [
+     "Juan M Uzal Golpe"
+    ],
+    "r": [],
+    "d": {
+     "Alejandro Rodríguez Parada": 1,
+     "Evaristo Lareo Arias": 2,
+     "Fernando Montans Fresco": 3,
+     "David Nuñez Prieto": 4,
+     "Marcos Barral Taboas": 6,
+     "Javier Rodríguez Giao": 7,
+     "Juan M Uzal Golpe": 8,
+     "Senar A Fernández García": 9,
+     "Rubén Sabio Sánchez": 10,
+     "Carlos E Liñares Gestal": 11,
+     "Miguel José Veas Pérez De Tudela Rodríguez": 12,
+     "Óscar García Torreiro": 13,
+     "German Abuin Rodríguez": 15,
+     "Ramiro García Ramos": 17
+    },
+    "c": [],
+    "rm": {},
+    "id": "1478298"
    }
   },
   "dorsales": {
    "Alejandro Rodríguez Parada": 1,
    "Javier Rodríguez Giao": 7,
    "David Nuñez Prieto": 4,
-   "Senar A Fernández García": 6,
    "Óscar García Torreiro": 13,
    "Carlos E Liñares Gestal": 11,
+   "Senar A Fernández García": 6,
+   "Ramiro García Ramos": 17,
    "Miguel José Veas Pérez De Tudela Rodríguez": 14,
    "Carlos Fariña Canito": 21,
    "Juan M Uzal Golpe": 26,
    "José L García Méndez": 12,
+   "Fernando Montans Fresco": 3,
    "Marcos Barral Taboas": 9,
    "Miguel Magan Labora": 18,
-   "Ramiro García Ramos": 17,
+   "Rubén Sabio Sánchez": 10,
    "Sergio Barbeito Rodríguez": 5,
-   "Fernando Montans Fresco": 3,
    "Pablo González Baña": 22,
    "Bruno López Sanda": 23,
-   "Rubén Sabio Sánchez": 10,
    "José Antonio Louro Gómez": 15,
    "German Abuin Rodríguez": 24,
    "Diego Pita Patiño": 28,
    "Martín Sánchez López": 16,
-   "Evaristo Lareo Arias": 29,
+   "Evaristo Lareo Arias": 2,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-05T00:57"
+  "descargado": "2026-12-06T00:01"
  }
 ];
