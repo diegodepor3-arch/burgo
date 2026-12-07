@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-06T23:22";
+const ACTUALIZADO = "2026-12-07T08:05";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -42,98 +42,120 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "VISANTOÑA C.F.",
-    "pts": 29,
-    "pj": 13,
-    "g": 9,
+    "pts": 32,
+    "pj": 14,
+    "g": 10,
     "e": 2,
     "p": 2,
-    "gf": 26,
-    "gc": 12,
+    "gf": 29,
+    "gc": 13,
+    "propio": false
+   },
+   {
+    "equipo": "C.D. CIUDAD JARDIN",
+    "pts": 25,
+    "pj": 14,
+    "g": 7,
+    "e": 4,
+    "p": 3,
+    "gf": 24,
+    "gc": 27,
     "propio": false
    },
    {
     "equipo": "ATLETICO CASTROS",
     "pts": 25,
-    "pj": 13,
+    "pj": 14,
     "g": 8,
     "e": 1,
-    "p": 4,
-    "gf": 27,
-    "gc": 19,
+    "p": 5,
+    "gf": 28,
+    "gc": 22,
     "propio": false
    },
    {
-    "equipo": "SPORTING BURGO",
-    "pts": 23,
-    "pj": 13,
-    "g": 6,
-    "e": 5,
-    "p": 2,
-    "gf": 39,
-    "gc": 24,
-    "propio": true
-   },
-   {
     "equipo": "SUEVOS C.F.",
-    "pts": 23,
-    "pj": 13,
+    "pts": 24,
+    "pj": 14,
     "g": 7,
-    "e": 2,
+    "e": 3,
     "p": 4,
     "gf": 28,
     "gc": 14,
     "propio": false
    },
    {
-    "equipo": "LICEO DE MONELOS S.D.",
+    "equipo": "SPORTING BURGO",
     "pts": 23,
-    "pj": 13,
-    "g": 7,
-    "e": 2,
-    "p": 4,
-    "gf": 30,
-    "gc": 26,
-    "propio": false
+    "pj": 14,
+    "g": 6,
+    "e": 5,
+    "p": 3,
+    "gf": 42,
+    "gc": 28,
+    "propio": true
    },
    {
-    "equipo": "C.D. CIUDAD JARDIN",
-    "pts": 22,
-    "pj": 13,
-    "g": 6,
-    "e": 4,
-    "p": 3,
-    "gf": 23,
-    "gc": 27,
+    "equipo": "LICEO DE MONELOS S.D.",
+    "pts": 23,
+    "pj": 14,
+    "g": 7,
+    "e": 2,
+    "p": 5,
+    "gf": 31,
+    "gc": 29,
     "propio": false
    },
    {
     "equipo": "OLIMPICO C.F. \"B\"",
-    "pts": 19,
-    "pj": 13,
-    "g": 6,
+    "pts": 22,
+    "pj": 14,
+    "g": 7,
     "e": 1,
     "p": 6,
-    "gf": 31,
-    "gc": 31,
+    "gf": 33,
+    "gc": 32,
     "propio": false
    },
    {
     "equipo": "A.D. CULLEREDO",
-    "pts": 18,
-    "pj": 13,
-    "g": 5,
+    "pts": 21,
+    "pj": 14,
+    "g": 6,
     "e": 3,
     "p": 5,
-    "gf": 25,
-    "gc": 22,
+    "gf": 29,
+    "gc": 25,
+    "propio": false
+   },
+   {
+    "equipo": "XUVENTUDE DE CRENDES C.F.",
+    "pts": 20,
+    "pj": 14,
+    "g": 5,
+    "e": 5,
+    "p": 4,
+    "gf": 24,
+    "gc": 23,
+    "propio": false
+   },
+   {
+    "equipo": "C.C.D. CURTIS",
+    "pts": 20,
+    "pj": 14,
+    "g": 5,
+    "e": 5,
+    "p": 4,
+    "gf": 19,
+    "gc": 23,
     "propio": false
    },
    {
     "equipo": "MARINO C.F.",
-    "pts": 18,
-    "pj": 13,
+    "pts": 19,
+    "pj": 14,
     "g": 5,
-    "e": 3,
+    "e": 4,
     "p": 5,
     "gf": 29,
     "gc": 28,
@@ -142,100 +164,78 @@ const EQUIPOS = [
    {
     "equipo": "ONCE CABALLEROS C.F.",
     "pts": 17,
-    "pj": 13,
+    "pj": 14,
     "g": 5,
     "e": 2,
-    "p": 6,
+    "p": 7,
     "gf": 25,
-    "gc": 20,
-    "propio": false
-   },
-   {
-    "equipo": "XUVENTUDE DE CRENDES C.F.",
-    "pts": 17,
-    "pj": 13,
-    "g": 4,
-    "e": 5,
-    "p": 4,
-    "gf": 22,
-    "gc": 22,
-    "propio": false
-   },
-   {
-    "equipo": "C.C.D. CURTIS",
-    "pts": 17,
-    "pj": 13,
-    "g": 4,
-    "e": 5,
-    "p": 4,
-    "gf": 18,
-    "gc": 23,
-    "propio": false
-   },
-   {
-    "equipo": "C.F. CARNOEDO",
-    "pts": 15,
-    "pj": 13,
-    "g": 4,
-    "e": 3,
-    "p": 6,
-    "gf": 25,
-    "gc": 36,
-    "propio": false
-   },
-   {
-    "equipo": "PORTAZGO S.D.",
-    "pts": 14,
-    "pj": 13,
-    "g": 3,
-    "e": 5,
-    "p": 5,
-    "gf": 28,
-    "gc": 30,
-    "propio": false
-   },
-   {
-    "equipo": "S.D. BREXO LEMA",
-    "pts": 14,
-    "pj": 13,
-    "g": 3,
-    "e": 5,
-    "p": 5,
-    "gf": 12,
-    "gc": 17,
+    "gc": 21,
     "propio": false
    },
    {
     "equipo": "S.D.C. TEIXEIRO",
-    "pts": 14,
-    "pj": 13,
-    "g": 4,
+    "pts": 17,
+    "pj": 14,
+    "g": 5,
     "e": 2,
     "p": 7,
-    "gf": 19,
-    "gc": 31,
-    "propio": false
-   },
-   {
-    "equipo": "OZA JUVENIL S.D.",
-    "pts": 8,
-    "pj": 13,
-    "g": 2,
-    "e": 2,
-    "p": 9,
     "gf": 22,
     "gc": 32,
     "propio": false
    },
    {
-    "equipo": "C.F. OZACESURAS",
-    "pts": 8,
-    "pj": 13,
-    "g": 2,
+    "equipo": "C.F. CARNOEDO",
+    "pts": 15,
+    "pj": 14,
+    "g": 4,
+    "e": 3,
+    "p": 7,
+    "gf": 26,
+    "gc": 39,
+    "propio": false
+   },
+   {
+    "equipo": "S.D. BREXO LEMA",
+    "pts": 14,
+    "pj": 14,
+    "g": 3,
+    "e": 5,
+    "p": 6,
+    "gf": 13,
+    "gc": 19,
+    "propio": false
+   },
+   {
+    "equipo": "PORTAZGO S.D.",
+    "pts": 14,
+    "pj": 14,
+    "g": 3,
+    "e": 5,
+    "p": 6,
+    "gf": 29,
+    "gc": 32,
+    "propio": false
+   },
+   {
+    "equipo": "OZA JUVENIL S.D.",
+    "pts": 11,
+    "pj": 14,
+    "g": 3,
     "e": 2,
     "p": 9,
+    "gf": 25,
+    "gc": 33,
+    "propio": false
+   },
+   {
+    "equipo": "C.F. OZACESURAS",
+    "pts": 8,
+    "pj": 14,
+    "g": 2,
+    "e": 2,
+    "p": 10,
     "gf": 14,
-    "gc": 29,
+    "gc": 30,
     "propio": false
    }
   ],
@@ -363,8 +363,8 @@ const EQUIPOS = [
     "hora": "16:30",
     "local": false,
     "rival": "A.D. CULLEREDO",
-    "resultado": "",
-    "campo": "Municip. De Tarrio, (Culleredo)"
+    "resultado": "4-3",
+    "campo": ""
    },
    {
     "jornada": 15,
@@ -373,7 +373,7 @@ const EQUIPOS = [
     "local": false,
     "rival": "OLIMPICO C.F. \"B\"",
     "resultado": "",
-    "campo": ""
+    "campo": "Complejo Deportivo, (Vilaboa)"
    },
    {
     "jornada": 16,
@@ -551,23 +551,23 @@ const EQUIPOS = [
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=27021835&codcompeticion=26991090",
   "escudos": {
    "PORTAZGO S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801957_19700101_010000_1573847035.jpg",
-   "OLIMPICO C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
    "SUEVOS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000975565_96F4EEB9_C740_4BB3_87EF_5DFA50AB4BFE.jpeg",
    "MARINO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801995_Escudo_Marino_en_color.jpg",
+   "ONCE CABALLEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
+   "C.D. CIUDAD JARDIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001218414_Imagen_de_WhatsApp_2024_04_26_a_las_20.12.37_97ce5fe8.jpg",
    "S.D.C. TEIXEIRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001717968_Imagen_de_WhatsApp_2024_09_05_a_las_13.00.45_ae06fad9.jpg",
    "ATLETICO CASTROS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001611037_escudo128.png",
    "XUVENTUDE DE CRENDES C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000805476_20190909_010645.jpg",
    "S.D. BREXO LEMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100238_ESCUDO_JPG.jpg",
-   "A.D. CULLEREDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
-   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
-   "ONCE CABALLEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
-   "C.D. CIUDAD JARDIN": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001218414_Imagen_de_WhatsApp_2024_04_26_a_las_20.12.37_97ce5fe8.jpg",
-   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
-   "C.F. CARNOEDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000958843_ProfilePhoto.jpgCARNOEDO.jpg",
    "C.F. OZACESURAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001117000_ESCUDO_BUENO_RECTIFICADO.jpg",
    "C.C.D. CURTIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940968_20211003_102818.jpg",
+   "OZA JUVENIL S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000734970_00100_0000629374_Untitled_-_1.jpg",
+   "C.F. CARNOEDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000958843_ProfilePhoto.jpgCARNOEDO.jpg",
    "LICEO DE MONELOS S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000884334_liceo_monelos_1.png",
-   "VISANTOÑA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000603560_v.jpg"
+   "VISANTOÑA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000603560_v.jpg",
+   "A.D. CULLEREDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
+   "OLIMPICO C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
+   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg"
   },
   "actas": {
    "5": {
@@ -1567,6 +1567,86 @@ const EQUIPOS = [
     ],
     "rm": {},
     "id": "1442781"
+   },
+   "14": {
+    "t": [
+     "Saúl Raposo Raposo",
+     "Nomar L Mota Martínez",
+     "Mario Barral García",
+     "José L Salcedo Soto",
+     "José S Cainzos Caballero",
+     "Martín López Lodeiro",
+     "Marcos Arguelles Rodríguez",
+     "Hugo Varela Vidal",
+     "Javier Liñares Rodríguez",
+     "Diego Sánchez Boquete",
+     "Óscar García Gende"
+    ],
+    "s": [
+     "Rubén Costoya Mosquera",
+     "Carlos Ferreiro Corujo",
+     "Pablo Gestal Santiso",
+     "Mario Ríos Carnota",
+     "Hugo Gómez Soto"
+    ],
+    "e": [
+     "Hugo Gómez Soto",
+     "Mario Ríos Carnota",
+     "Carlos Ferreiro Corujo",
+     "Pablo Gestal Santiso"
+    ],
+    "g": {
+     "Javier Liñares Rodríguez": 2,
+     "Óscar García Gende": 1
+    },
+    "a": [
+     "Hugo Varela Vidal",
+     "José S Cainzos Caballero",
+     "Mario Barral García"
+    ],
+    "r": [],
+    "d": {
+     "Saúl Raposo Raposo": 1,
+     "Nomar L Mota Martínez": 2,
+     "Mario Barral García": 3,
+     "José L Salcedo Soto": 4,
+     "José S Cainzos Caballero": 5,
+     "Martín López Lodeiro": 6,
+     "Marcos Arguelles Rodríguez": 7,
+     "Hugo Varela Vidal": 8,
+     "Javier Liñares Rodríguez": 9,
+     "Diego Sánchez Boquete": 10,
+     "Óscar García Gende": 11,
+     "Rubén Costoya Mosquera": 13,
+     "Carlos Ferreiro Corujo": 12,
+     "Pablo Gestal Santiso": 14,
+     "Mario Ríos Carnota": 15,
+     "Hugo Gómez Soto": 16
+    },
+    "c": [
+     [
+      "Hugo Gómez Soto",
+      "Marcos Arguelles Rodríguez",
+      59
+     ],
+     [
+      "Mario Ríos Carnota",
+      "Martín López Lodeiro",
+      70
+     ],
+     [
+      "Carlos Ferreiro Corujo",
+      "Óscar García Gende",
+      85
+     ],
+     [
+      "Pablo Gestal Santiso",
+      "Diego Sánchez Boquete",
+      85
+     ]
+    ],
+    "rm": {},
+    "id": "1442791"
    }
   },
   "dorsales": {
@@ -1578,21 +1658,21 @@ const EQUIPOS = [
    "Javier Liñares Rodríguez": 9,
    "Nomar L Mota Martínez": 2,
    "Mario Ríos Carnota": 8,
+   "Saúl Raposo Raposo": 1,
    "Hugo Gómez Soto": 11,
    "Yago Salvado Pardo": 12,
-   "Rubén Costoya Mosquera": 1,
-   "Hugo Varela Vidal": 15,
-   "Saúl Raposo Raposo": 13,
    "Marcos Arguelles Rodríguez": 7,
    "Pablo Gestal Santiso": 14,
+   "Hugo Varela Vidal": 15,
+   "Álvaro Soto Ferreiro": 13,
    "Diego Castro García": 16,
    "Óscar García Gende": 17,
-   "Jorge Barreiro Sánchez": 18,
-   "Carlos Ferreiro Corujo": 19,
-   "Álvaro Soto Ferreiro": 20,
+   "Rubén Costoya Mosquera": 18,
+   "Jorge Barreiro Sánchez": 19,
+   "Carlos Ferreiro Corujo": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-06T07:30"
+  "descargado": "2026-12-07T08:04"
  },
  {
   "id": "senior-b",
@@ -2990,7 +3070,7 @@ const EQUIPOS = [
    "Stiven González Del Rosario": 23,
    "Brian Barbeito Díaz": 24
   },
-  "descargado": "2026-12-06T17:06"
+  "descargado": "2026-12-07T08:05"
  },
  {
   "id": "senior-a-fem",
@@ -10607,7 +10687,7 @@ const EQUIPOS = [
    "Gael Darriba Pérez": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-06T07:29"
+  "descargado": "2026-12-07T08:04"
  },
  {
   "id": "prebenjamin-a",
@@ -11276,7 +11356,7 @@ const EQUIPOS = [
    "Dame Seck": 12,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-06T07:30"
+  "descargado": "2026-12-07T08:05"
  },
  {
   "id": "infantil-a-fem",
@@ -11827,7 +11907,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-06T17:06"
+  "descargado": "2026-12-07T08:05"
  },
  {
   "id": "senior-c-fem",
