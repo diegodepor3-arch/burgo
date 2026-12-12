@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-11T20:51";
+const ACTUALIZADO = "2026-12-12T11:04";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1687,6 +1687,7 @@ const EQUIPOS = [
    "Cesar David Cabeza Fajardo",
    "Óscar Carbajales Mosquera",
    "Unai Costa Muñiz",
+   "Bruno Henrique Da Silva Euflausino",
    "David Díaz Pena",
    "Yago Esporas Tudoli",
    "Pablo Estraviz Freire",
@@ -3070,7 +3071,7 @@ const EQUIPOS = [
    "Stiven González Del Rosario": 23,
    "Brian Barbeito Díaz": 24
   },
-  "descargado": "2026-12-11T03:25"
+  "descargado": "2026-12-12T11:03"
  },
  {
   "id": "senior-a-fem",
@@ -4101,7 +4102,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-11T03:25"
+  "descargado": "2026-12-12T11:04"
  },
  {
   "id": "juvenil-a",
@@ -7238,7 +7239,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-10T09:35"
+  "descargado": "2026-12-12T11:03"
  },
  {
   "id": "cadete-a",
@@ -7305,58 +7306,58 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.C.D. CURTIS",
-    "pts": 23,
-    "pj": 10,
-    "g": 7,
-    "e": 2,
-    "p": 1,
-    "gf": 37,
-    "gc": 10,
-    "propio": false
-   },
-   {
     "equipo": "ATLETICO SAN PEDRO",
-    "pts": 22,
-    "pj": 10,
-    "g": 7,
+    "pts": 25,
+    "pj": 11,
+    "g": 8,
     "e": 1,
     "p": 2,
-    "gf": 43,
+    "gf": 46,
     "gc": 12,
     "propio": false
    },
    {
     "equipo": "SADA C.F. \"B\"",
-    "pts": 21,
-    "pj": 10,
-    "g": 7,
+    "pts": 24,
+    "pj": 11,
+    "g": 8,
     "e": 0,
     "p": 3,
-    "gf": 41,
-    "gc": 16,
+    "gf": 46,
+    "gc": 18,
+    "propio": false
+   },
+   {
+    "equipo": "C.C.D. CURTIS",
+    "pts": 24,
+    "pj": 11,
+    "g": 7,
+    "e": 3,
+    "p": 1,
+    "gf": 38,
+    "gc": 11,
     "propio": false
    },
    {
     "equipo": "MARINO C.F.",
-    "pts": 18,
-    "pj": 10,
-    "g": 6,
+    "pts": 21,
+    "pj": 11,
+    "g": 7,
     "e": 0,
     "p": 4,
-    "gf": 31,
+    "gf": 37,
     "gc": 24,
     "propio": false
    },
    {
     "equipo": "A.D. CRISTO REY \"B\"",
-    "pts": 18,
-    "pj": 10,
+    "pts": 19,
+    "pj": 11,
     "g": 6,
-    "e": 0,
+    "e": 1,
     "p": 4,
-    "gf": 30,
-    "gc": 35,
+    "gf": 31,
+    "gc": 36,
     "propio": false
    },
    {
@@ -7372,46 +7373,46 @@ const EQUIPOS = [
    },
    {
     "equipo": "UNION CAMPESTRE F.C.",
-    "pts": 10,
-    "pj": 10,
-    "g": 3,
+    "pts": 13,
+    "pj": 11,
+    "g": 4,
     "e": 1,
     "p": 6,
-    "gf": 17,
+    "gf": 29,
     "gc": 33,
     "propio": false
    },
    {
     "equipo": "A.D. CULLEREDO",
     "pts": 10,
-    "pj": 10,
+    "pj": 11,
     "g": 3,
     "e": 1,
-    "p": 6,
-    "gf": 18,
-    "gc": 28,
+    "p": 7,
+    "gf": 20,
+    "gc": 33,
     "propio": false
    },
    {
     "equipo": "ATL. CERCEDENSE",
     "pts": 9,
-    "pj": 10,
+    "pj": 11,
     "g": 3,
     "e": 0,
-    "p": 7,
+    "p": 8,
     "gf": 12,
-    "gc": 25,
+    "gc": 28,
     "propio": false
    },
    {
     "equipo": "U.D.J. ALMEIRAS",
     "pts": 8,
-    "pj": 10,
+    "pj": 11,
     "g": 2,
     "e": 2,
-    "p": 6,
+    "p": 7,
     "gf": 24,
-    "gc": 41,
+    "gc": 47,
     "propio": false
    },
    {
@@ -7450,12 +7451,12 @@ const EQUIPOS = [
    {
     "equipo": "S.D. BREXO LEMA",
     "pts": 1,
-    "pj": 10,
+    "pj": 11,
     "g": 0,
     "e": 1,
-    "p": 9,
+    "p": 10,
     "gf": 12,
-    "gc": 58,
+    "gc": 70,
     "propio": false
    }
   ],
@@ -8582,7 +8583,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-11T03:24"
+  "descargado": "2026-12-12T11:03"
  },
  {
   "id": "infantil-a",
@@ -10129,7 +10130,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-11T03:25"
+  "descargado": "2026-12-12T11:04"
  },
  {
   "id": "benjamin-a",
@@ -13924,6 +13925,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 2,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-10T09:34"
+  "descargado": "2026-12-12T11:02"
  }
 ];
