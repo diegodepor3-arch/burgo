@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T09:48";
+const ACTUALIZADO = "2026-12-17T16:33";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3218,7 +3218,7 @@ const EQUIPOS = [
    "Brian Barbeito Díaz": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-17T02:23"
+  "descargado": "2026-12-17T16:32"
  },
  {
   "id": "senior-a-fem",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-17T02:24"
+  "descargado": "2026-12-17T16:33"
  },
  {
   "id": "juvenil-a",
@@ -5710,6 +5710,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "A.D. CULLEREDO \"B\"",
+    "pts": 22,
+    "pj": 10,
+    "g": 7,
+    "e": 1,
+    "p": 2,
+    "gf": 39,
+    "gc": 30,
+    "propio": false
+   },
+   {
     "equipo": "C.D. CIUDAD \"B\"",
     "pts": 21,
     "pj": 10,
@@ -5718,17 +5729,6 @@ const EQUIPOS = [
     "p": 3,
     "gf": 35,
     "gc": 22,
-    "propio": false
-   },
-   {
-    "equipo": "A.D. CULLEREDO \"B\"",
-    "pts": 20,
-    "pj": 10,
-    "g": 6,
-    "e": 2,
-    "p": 2,
-    "gf": 32,
-    "gc": 30,
     "propio": false
    },
    {
@@ -5821,13 +5821,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "CLUB ROSALÍA MERA \"B\"",
-    "pts": 2,
+    "pts": 1,
     "pj": 10,
     "g": 0,
-    "e": 2,
-    "p": 8,
+    "e": 1,
+    "p": 9,
     "gf": 17,
-    "gc": 90,
+    "gc": 97,
     "propio": false
    }
   ],
@@ -6890,7 +6890,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-16T21:44"
+  "descargado": "2026-12-17T16:31"
  },
  {
   "id": "cadete-a-fem",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-17T02:23"
+  "descargado": "2026-12-17T16:32"
  },
  {
   "id": "cadete-a",
@@ -12387,7 +12387,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-16T21:44"
+  "descargado": "2026-12-17T16:32"
  },
  {
   "id": "senior-c-fem",
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-17T02:23"
+  "descargado": "2026-12-17T16:32"
  },
  {
   "id": "veteranos-a",
