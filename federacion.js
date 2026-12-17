@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T16:33";
+const ACTUALIZADO = "2026-12-17T21:13";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1740,7 +1740,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-17T09:47"
+  "descargado": "2026-12-17T21:13"
  },
  {
   "id": "senior-b",
@@ -4363,6 +4363,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "U.D. PAIOSACO- H. AÑON",
+    "pts": 20,
+    "pj": 13,
+    "g": 6,
+    "e": 2,
+    "p": 5,
+    "gf": 22,
+    "gc": 20,
+    "propio": false
+   },
+   {
     "equipo": "A.D. CULLEREDO",
     "pts": 19,
     "pj": 12,
@@ -4396,17 +4407,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "U.D. PAIOSACO- H. AÑON",
-    "pts": 17,
-    "pj": 12,
-    "g": 5,
-    "e": 2,
-    "p": 5,
-    "gf": 20,
-    "gc": 19,
-    "propio": false
-   },
-   {
     "equipo": "ATLETICO ARTEIXO \"B\"",
     "pts": 14,
     "pj": 12,
@@ -4431,12 +4431,12 @@ const EQUIPOS = [
    {
     "equipo": "SPORTING MEICENDE",
     "pts": 8,
-    "pj": 12,
+    "pj": 13,
     "g": 2,
     "e": 2,
-    "p": 8,
-    "gf": 21,
-    "gc": 36,
+    "p": 9,
+    "gf": 22,
+    "gc": 38,
     "propio": false
    },
    {
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-17T09:46"
+  "descargado": "2026-12-17T21:12"
  },
  {
   "id": "juvenil-b",
@@ -8936,7 +8936,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-17T02:24"
+  "descargado": "2026-12-17T21:12"
  },
  {
   "id": "infantil-a",
@@ -9994,7 +9994,7 @@ const EQUIPOS = [
    "Tizziano Valentino Castiglioni Colina": 21,
    "Juan Gabriel Pereira Pérez": 22
   },
-  "descargado": "2026-12-17T09:47"
+  "descargado": "2026-12-17T21:13"
  },
  {
   "id": "alevin-a",
@@ -10527,7 +10527,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-17T09:46"
+  "descargado": "2026-12-17T21:12"
  },
  {
   "id": "benjamin-a",
@@ -14501,6 +14501,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-17T02:24"
+  "descargado": "2026-12-17T21:12"
  }
 ];
