@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-16T21:44";
+const ACTUALIZADO = "2026-12-17T02:24";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1829,12 +1829,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "ATLÉTICO CERCEDENSE",
-    "pts": 21,
-    "pj": 11,
-    "g": 6,
+    "pts": 24,
+    "pj": 12,
+    "g": 7,
     "e": 3,
     "p": 2,
-    "gf": 30,
+    "gf": 40,
     "gc": 10,
     "propio": false
    },
@@ -1928,13 +1928,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "RODIS FUTBOL CLUB",
-    "pts": 8,
-    "pj": 11,
+    "pts": 5,
+    "pj": 12,
     "g": 2,
     "e": 2,
-    "p": 7,
+    "p": 8,
     "gf": 13,
-    "gc": 24,
+    "gc": 34,
     "propio": false
    },
    {
@@ -3218,7 +3218,7 @@ const EQUIPOS = [
    "Brian Barbeito Díaz": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-16T01:10"
+  "descargado": "2026-12-17T02:23"
  },
  {
   "id": "senior-a-fem",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-16T12:23"
+  "descargado": "2026-12-17T02:24"
  },
  {
   "id": "juvenil-a",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-16T12:22"
+  "descargado": "2026-12-17T02:23"
  },
  {
   "id": "cadete-a",
@@ -8936,7 +8936,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-16T12:22"
+  "descargado": "2026-12-17T02:24"
  },
  {
   "id": "infantil-a",
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-16T01:10"
+  "descargado": "2026-12-17T02:23"
  },
  {
   "id": "veteranos-a",
@@ -14501,6 +14501,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-16T12:22"
+  "descargado": "2026-12-17T02:24"
  }
 ];
