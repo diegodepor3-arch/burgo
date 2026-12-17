@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-17T02:24";
+const ACTUALIZADO = "2026-12-17T09:48";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1740,7 +1740,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-16T21:43"
+  "descargado": "2026-12-17T09:47"
  },
  {
   "id": "senior-b",
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-16T12:23"
+  "descargado": "2026-12-17T09:46"
  },
  {
   "id": "juvenil-b",
@@ -9994,7 +9994,7 @@ const EQUIPOS = [
    "Tizziano Valentino Castiglioni Colina": 21,
    "Juan Gabriel Pereira Pérez": 22
   },
-  "descargado": "2026-12-16T21:43"
+  "descargado": "2026-12-17T09:47"
  },
  {
   "id": "alevin-a",
@@ -10084,24 +10084,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "A.D. CULLEREDO",
-    "pts": 3,
-    "pj": 7,
-    "g": 1,
+    "pts": 6,
+    "pj": 8,
+    "g": 2,
     "e": 0,
     "p": 6,
-    "gf": 12,
-    "gc": 33,
+    "gf": 15,
+    "gc": 34,
     "propio": false
    },
    {
     "equipo": "PORTAZGO S.D. \"A\"",
     "pts": 0,
-    "pj": 7,
+    "pj": 8,
     "g": 0,
     "e": 0,
-    "p": 7,
-    "gf": 6,
-    "gc": 46,
+    "p": 8,
+    "gf": 7,
+    "gc": 49,
     "propio": false
    }
   ],
@@ -10527,7 +10527,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-16T12:23"
+  "descargado": "2026-12-17T09:46"
  },
  {
   "id": "benjamin-a",
@@ -11128,7 +11128,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-16T21:42"
+  "descargado": "2026-12-17T09:47"
  },
  {
   "id": "prebenjamin-a",
@@ -11836,7 +11836,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-16T21:43"
+  "descargado": "2026-12-17T09:48"
  },
  {
   "id": "infantil-a-fem",
