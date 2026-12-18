@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T00:33";
+const ACTUALIZADO = "2026-12-18T06:35";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3275,12 +3275,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "RACING CLUB FERROL S.A.D.",
-    "pts": 25,
+    "pts": 24,
     "pj": 12,
     "g": 8,
-    "e": 1,
-    "p": 3,
-    "gf": 45,
+    "e": 0,
+    "p": 4,
+    "gf": 42,
     "gc": 17,
     "propio": false
    },
@@ -3297,13 +3297,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "BREXO LEMA S.D.",
-    "pts": 19,
+    "pts": 21,
     "pj": 12,
-    "g": 6,
-    "e": 1,
+    "g": 7,
+    "e": 0,
     "p": 5,
     "gf": 28,
-    "gc": 20,
+    "gc": 17,
     "propio": false
    },
    {
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-17T16:33"
+  "descargado": "2026-12-18T06:33"
  },
  {
   "id": "juvenil-a",
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-17T21:12"
+  "descargado": "2026-12-18T06:34"
  },
  {
   "id": "juvenil-b",
@@ -8936,7 +8936,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-17T21:12"
+  "descargado": "2026-12-18T06:34"
  },
  {
   "id": "infantil-a",
@@ -10527,7 +10527,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-17T21:12"
+  "descargado": "2026-12-18T06:34"
  },
  {
   "id": "benjamin-a",
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-17T16:32"
+  "descargado": "2026-12-18T06:33"
  },
  {
   "id": "veteranos-a",
@@ -14501,6 +14501,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-17T21:12"
+  "descargado": "2026-12-18T06:35"
  }
 ];
