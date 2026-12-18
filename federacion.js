@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T18:54";
+const ACTUALIZADO = "2026-12-18T22:47";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -52,6 +52,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "ATLETICO CASTROS",
+    "pts": 28,
+    "pj": 16,
+    "g": 9,
+    "e": 1,
+    "p": 6,
+    "gf": 33,
+    "gc": 26,
+    "propio": false
+   },
+   {
     "equipo": "SUEVOS C.F.",
     "pts": 27,
     "pj": 15,
@@ -71,17 +82,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 24,
     "gc": 28,
-    "propio": false
-   },
-   {
-    "equipo": "ATLETICO CASTROS",
-    "pts": 25,
-    "pj": 15,
-    "g": 8,
-    "e": 1,
-    "p": 6,
-    "gf": 28,
-    "gc": 23,
     "propio": false
    },
    {
@@ -230,12 +230,12 @@ const EQUIPOS = [
    {
     "equipo": "C.F. OZACESURAS",
     "pts": 8,
-    "pj": 15,
+    "pj": 16,
     "g": 2,
     "e": 2,
-    "p": 11,
-    "gf": 17,
-    "gc": 35,
+    "p": 12,
+    "gf": 20,
+    "gc": 40,
     "propio": false
    }
   ],
@@ -1740,7 +1740,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-18T13:50"
+  "descargado": "2026-12-18T22:46"
  },
  {
   "id": "senior-b",
@@ -6890,7 +6890,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-18T13:51"
+  "descargado": "2026-12-18T22:47"
  },
  {
   "id": "cadete-a-fem",
@@ -9994,7 +9994,7 @@ const EQUIPOS = [
    "Tizziano Valentino Castiglioni Colina": 21,
    "Juan Gabriel Pereira Pérez": 22
   },
-  "descargado": "2026-12-18T13:51"
+  "descargado": "2026-12-18T22:47"
  },
  {
   "id": "alevin-a",
@@ -10527,7 +10527,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-18T06:34"
+  "descargado": "2026-12-18T22:46"
  },
  {
   "id": "benjamin-a",
@@ -11128,7 +11128,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-18T13:51"
+  "descargado": "2026-12-18T22:47"
  },
  {
   "id": "prebenjamin-a",
@@ -14501,6 +14501,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-18T06:35"
+  "descargado": "2026-12-18T22:46"
  }
 ];
