@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T13:52";
+const ACTUALIZADO = "2026-12-18T18:54";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-18T06:33"
+  "descargado": "2026-12-18T18:53"
  },
  {
   "id": "juvenil-a",
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-18T06:34"
+  "descargado": "2026-12-18T18:54"
  },
  {
   "id": "juvenil-b",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-18T00:33"
+  "descargado": "2026-12-18T18:52"
  },
  {
   "id": "cadete-a",
@@ -7587,13 +7587,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "C.C.D. CURTIS",
-    "pts": 26,
-    "pj": 11,
-    "g": 8,
+    "pts": 29,
+    "pj": 12,
+    "g": 9,
     "e": 2,
     "p": 1,
-    "gf": 39,
-    "gc": 11,
+    "gf": 43,
+    "gc": 12,
     "propio": false
    },
    {
@@ -7676,12 +7676,12 @@ const EQUIPOS = [
    {
     "equipo": "ATL. CERCEDENSE",
     "pts": 9,
-    "pj": 11,
+    "pj": 12,
     "g": 3,
     "e": 0,
-    "p": 8,
-    "gf": 12,
-    "gc": 28,
+    "p": 9,
+    "gf": 13,
+    "gc": 32,
     "propio": false
    },
    {
@@ -8936,7 +8936,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-18T06:34"
+  "descargado": "2026-12-18T18:54"
  },
  {
   "id": "infantil-a",
@@ -12387,7 +12387,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-18T00:33"
+  "descargado": "2026-12-18T18:53"
  },
  {
   "id": "senior-c-fem",
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-18T06:33"
+  "descargado": "2026-12-18T18:53"
  },
  {
   "id": "veteranos-a",
