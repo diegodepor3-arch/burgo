@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-18T22:47";
+const ACTUALIZADO = "2026-12-19T02:09";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1850,25 +1850,25 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S.D SAN MARTIÑO",
-    "pts": 16,
-    "pj": 12,
-    "g": 4,
-    "e": 4,
-    "p": 4,
-    "gf": 16,
-    "gc": 17,
+    "equipo": "S. D. VILASANTAR",
+    "pts": 18,
+    "pj": 13,
+    "g": 5,
+    "e": 3,
+    "p": 5,
+    "gf": 27,
+    "gc": 25,
     "propio": false
    },
    {
-    "equipo": "S. D. VILASANTAR",
-    "pts": 15,
-    "pj": 12,
+    "equipo": "S.D SAN MARTIÑO",
+    "pts": 16,
+    "pj": 13,
     "g": 4,
-    "e": 3,
+    "e": 4,
     "p": 5,
-    "gf": 23,
-    "gc": 24,
+    "gf": 17,
+    "gc": 21,
     "propio": false
    },
    {
@@ -3218,7 +3218,7 @@ const EQUIPOS = [
    "Brian Barbeito Díaz": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-18T13:52"
+  "descargado": "2026-12-19T02:07"
  },
  {
   "id": "senior-a-fem",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-18T18:53"
+  "descargado": "2026-12-19T02:08"
  },
  {
   "id": "juvenil-a",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-18T18:52"
+  "descargado": "2026-12-19T02:08"
  },
  {
   "id": "cadete-a",
@@ -11836,7 +11836,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-18T13:52"
+  "descargado": "2026-12-19T02:08"
  },
  {
   "id": "infantil-a-fem",
@@ -12387,7 +12387,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-18T18:53"
+  "descargado": "2026-12-19T02:08"
  },
  {
   "id": "senior-c-fem",
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-18T18:53"
+  "descargado": "2026-12-19T02:09"
  },
  {
   "id": "veteranos-a",
