@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T18:25";
+const ACTUALIZADO = "2026-12-19T22:07";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1795,6 +1795,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.D. X. ARANGA",
+    "pts": 31,
+    "pj": 13,
+    "g": 10,
+    "e": 1,
+    "p": 2,
+    "gf": 56,
+    "gc": 19,
+    "propio": false
+   },
+   {
     "equipo": "S.E. ABELLA S.D.C.",
     "pts": 28,
     "pj": 12,
@@ -1803,17 +1814,6 @@ const EQUIPOS = [
     "p": 2,
     "gf": 36,
     "gc": 13,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. X. ARANGA",
-    "pts": 28,
-    "pj": 12,
-    "g": 9,
-    "e": 1,
-    "p": 2,
-    "gf": 50,
-    "gc": 18,
     "propio": false
    },
    {
@@ -1907,12 +1907,12 @@ const EQUIPOS = [
    {
     "equipo": "ATL. SOBRADO XUVENTUDE",
     "pts": 9,
-    "pj": 12,
+    "pj": 13,
     "g": 2,
     "e": 3,
-    "p": 7,
-    "gf": 8,
-    "gc": 26,
+    "p": 8,
+    "gf": 9,
+    "gc": 32,
     "propio": false
    },
    {
@@ -3218,7 +3218,7 @@ const EQUIPOS = [
    "Brian Barbeito Díaz": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-19T14:09"
+  "descargado": "2026-12-19T22:07"
  },
  {
   "id": "senior-a-fem",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-19T14:09"
+  "descargado": "2026-12-19T22:07"
  },
  {
   "id": "juvenil-a",
@@ -6890,7 +6890,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-19T07:54"
+  "descargado": "2026-12-19T22:06"
  },
  {
   "id": "cadete-a-fem",
@@ -9994,7 +9994,7 @@ const EQUIPOS = [
    "Tizziano Valentino Castiglioni Colina": 21,
    "Juan Gabriel Pereira Pérez": 22
   },
-  "descargado": "2026-12-19T14:08"
+  "descargado": "2026-12-19T22:06"
  },
  {
   "id": "alevin-a",
@@ -11128,7 +11128,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-19T14:08"
+  "descargado": "2026-12-19T22:07"
  },
  {
   "id": "prebenjamin-a",
@@ -13445,6 +13445,17 @@ const EQUIPOS = [
     "propio": true
    },
    {
+    "equipo": "OZA DE LOS RÍOS",
+    "pts": 16,
+    "pj": 14,
+    "g": 5,
+    "e": 1,
+    "p": 8,
+    "gf": 26,
+    "gc": 38,
+    "propio": false
+   },
+   {
     "equipo": "LICEO DE MONELOS S.D.",
     "pts": 15,
     "pj": 13,
@@ -13469,12 +13480,12 @@ const EQUIPOS = [
    {
     "equipo": "C.C.D. CURTIS",
     "pts": 14,
-    "pj": 13,
+    "pj": 14,
     "g": 3,
     "e": 5,
-    "p": 5,
-    "gf": 19,
-    "gc": 22,
+    "p": 6,
+    "gf": 22,
+    "gc": 27,
     "propio": false
    },
    {
@@ -13486,17 +13497,6 @@ const EQUIPOS = [
     "p": 7,
     "gf": 19,
     "gc": 30,
-    "propio": false
-   },
-   {
-    "equipo": "OZA DE LOS RÍOS",
-    "pts": 13,
-    "pj": 13,
-    "g": 4,
-    "e": 1,
-    "p": 8,
-    "gf": 21,
-    "gc": 35,
     "propio": false
    },
    {
@@ -14501,6 +14501,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-19T07:53"
+  "descargado": "2026-12-19T22:06"
  }
 ];
