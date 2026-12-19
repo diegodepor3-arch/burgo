@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T07:54";
+const ACTUALIZADO = "2026-12-19T14:10";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3218,7 +3218,7 @@ const EQUIPOS = [
    "Brian Barbeito Díaz": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-19T02:07"
+  "descargado": "2026-12-19T14:09"
  },
  {
   "id": "senior-a-fem",
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-19T02:08"
+  "descargado": "2026-12-19T14:09"
  },
  {
   "id": "juvenil-a",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-19T02:08"
+  "descargado": "2026-12-19T14:09"
  },
  {
   "id": "cadete-a",
@@ -9994,7 +9994,7 @@ const EQUIPOS = [
    "Tizziano Valentino Castiglioni Colina": 21,
    "Juan Gabriel Pereira Pérez": 22
   },
-  "descargado": "2026-12-18T22:47"
+  "descargado": "2026-12-19T14:08"
  },
  {
   "id": "alevin-a",
@@ -11128,7 +11128,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-18T22:47"
+  "descargado": "2026-12-19T14:08"
  },
  {
   "id": "prebenjamin-a",
@@ -11227,12 +11227,12 @@ const EQUIPOS = [
    },
    {
     "equipo": "U.D. PAIOSACO H.AÑON",
-    "pts": 11,
-    "pj": 9,
-    "g": 3,
+    "pts": 14,
+    "pj": 10,
+    "g": 4,
     "e": 2,
     "p": 4,
-    "gf": 11,
+    "gf": 14,
     "gc": 14,
     "propio": false
    },
@@ -11272,12 +11272,12 @@ const EQUIPOS = [
    {
     "equipo": "S.E. ABELLA S.D.E C.",
     "pts": 1,
-    "pj": 9,
+    "pj": 10,
     "g": 0,
     "e": 1,
-    "p": 8,
+    "p": 9,
     "gf": 3,
-    "gc": 24,
+    "gc": 27,
     "propio": false
    },
    {
@@ -11836,7 +11836,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-19T02:08"
+  "descargado": "2026-12-19T14:10"
  },
  {
   "id": "infantil-a-fem",
