@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-20T06:18";
+const ACTUALIZADO = "2026-12-20T12:31";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3263,6 +3263,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "RACING CLUB FERROL S.A.D.",
+    "pts": 27,
+    "pj": 13,
+    "g": 9,
+    "e": 0,
+    "p": 4,
+    "gf": 48,
+    "gc": 21,
+    "propio": false
+   },
+   {
     "equipo": "C.D. CARIÑO",
     "pts": 25,
     "pj": 12,
@@ -3271,17 +3282,6 @@ const EQUIPOS = [
     "p": 3,
     "gf": 37,
     "gc": 14,
-    "propio": false
-   },
-   {
-    "equipo": "RACING CLUB FERROL S.A.D.",
-    "pts": 24,
-    "pj": 12,
-    "g": 8,
-    "e": 0,
-    "p": 4,
-    "gf": 42,
-    "gc": 17,
     "propio": false
    },
    {
@@ -3342,12 +3342,12 @@ const EQUIPOS = [
    {
     "equipo": "UNION CAMPESTRE",
     "pts": 11,
-    "pj": 12,
+    "pj": 13,
     "g": 3,
     "e": 2,
-    "p": 7,
-    "gf": 26,
-    "gc": 24,
+    "p": 8,
+    "gf": 30,
+    "gc": 30,
     "propio": false
    },
    {
@@ -4249,7 +4249,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-19T22:07"
+  "descargado": "2026-12-20T12:29"
  },
  {
   "id": "juvenil-a",
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-20T00:56"
+  "descargado": "2026-12-20T12:30"
  },
  {
   "id": "juvenil-b",
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-20T00:55"
+  "descargado": "2026-12-20T12:30"
  },
  {
   "id": "cadete-a",
@@ -11128,7 +11128,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-19T22:07"
+  "descargado": "2026-12-20T12:29"
  },
  {
   "id": "prebenjamin-a",
@@ -11836,7 +11836,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-20T00:56"
+  "descargado": "2026-12-20T12:30"
  },
  {
   "id": "infantil-a-fem",
@@ -11887,6 +11887,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "RACING CLUB FERROL S.A.D.",
+    "pts": 18,
+    "pj": 6,
+    "g": 6,
+    "e": 0,
+    "p": 0,
+    "gf": 24,
+    "gc": 3,
+    "propio": false
+   },
+   {
     "equipo": "ORZÁN S.D.",
     "pts": 18,
     "pj": 6,
@@ -11898,14 +11909,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "RACING CLUB FERROL S.A.D.",
-    "pts": 18,
-    "pj": 6,
-    "g": 6,
-    "e": 0,
-    "p": 0,
-    "gf": 24,
-    "gc": 3,
+    "equipo": "S.C.D. PASTORIZA",
+    "pts": 10,
+    "pj": 7,
+    "g": 3,
+    "e": 1,
+    "p": 3,
+    "gf": 28,
+    "gc": 21,
     "propio": false
    },
    {
@@ -11931,25 +11942,14 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "S.C.D. PASTORIZA",
-    "pts": 7,
-    "pj": 6,
-    "g": 2,
-    "e": 1,
-    "p": 3,
-    "gf": 22,
-    "gc": 18,
-    "propio": false
-   },
-   {
     "equipo": "C.F. BATALLADOR S.D.",
     "pts": 5,
-    "pj": 6,
+    "pj": 7,
     "g": 1,
     "e": 2,
-    "p": 3,
-    "gf": 15,
-    "gc": 22,
+    "p": 4,
+    "gf": 18,
+    "gc": 28,
     "propio": false
    },
    {
@@ -12387,7 +12387,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-20T00:56"
+  "descargado": "2026-12-20T12:31"
  },
  {
   "id": "senior-c-fem",
