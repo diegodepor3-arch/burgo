@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-19T22:07";
+const ACTUALIZADO = "2026-12-20T00:57";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1740,7 +1740,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-19T18:25"
+  "descargado": "2026-12-20T00:57"
  },
  {
   "id": "senior-b",
@@ -5635,7 +5635,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-19T18:24"
+  "descargado": "2026-12-20T00:56"
  },
  {
   "id": "juvenil-b",
@@ -6971,17 +6971,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "SPORTING CAMBRE",
-    "pts": 12,
-    "pj": 7,
-    "g": 4,
-    "e": 0,
-    "p": 3,
-    "gf": 13,
-    "gc": 16,
-    "propio": false
-   },
-   {
     "equipo": "SPORTING BURGO",
     "pts": 12,
     "pj": 7,
@@ -6991,6 +6980,17 @@ const EQUIPOS = [
     "gf": 17,
     "gc": 24,
     "propio": true
+   },
+   {
+    "equipo": "SPORTING CAMBRE",
+    "pts": 12,
+    "pj": 7,
+    "g": 4,
+    "e": 0,
+    "p": 3,
+    "gf": 13,
+    "gc": 16,
+    "propio": false
    },
    {
     "equipo": "S.D.RAPIDO NEDA",
@@ -7004,6 +7004,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.D. AS PONTES",
+    "pts": 9,
+    "pj": 8,
+    "g": 3,
+    "e": 0,
+    "p": 5,
+    "gf": 14,
+    "gc": 31,
+    "propio": false
+   },
+   {
     "equipo": "OZA JUVENIL S.D.",
     "pts": 7,
     "pj": 7,
@@ -7012,17 +7023,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 14,
     "gc": 17,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. AS PONTES",
-    "pts": 6,
-    "pj": 7,
-    "g": 2,
-    "e": 0,
-    "p": 5,
-    "gf": 11,
-    "gc": 31,
     "propio": false
    },
    {
@@ -7039,12 +7039,12 @@ const EQUIPOS = [
    {
     "equipo": "S.D. O VAL",
     "pts": 1,
-    "pj": 7,
+    "pj": 8,
     "g": 0,
     "e": 1,
-    "p": 6,
+    "p": 7,
     "gf": 7,
-    "gc": 37,
+    "gc": 40,
     "propio": false
    },
    {
@@ -7169,12 +7169,12 @@ const EQUIPOS = [
    "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
    "VICTORIA C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000004135_victoriacfblanco.jpg",
    "SPORTING CAMBRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
-   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
-   "ORZÁN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png",
    "C.D. AS PONTES": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001003337_ESCUDO_CD_AS_PONTES.jpg",
    "S.D. O VAL": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001560714_ESCUDO_SD_O_VAL.jpg",
    "CLUB DEPORTIVO NARON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000605087_C.D_Naron.png",
-   "RACING CLUB FERROL S.A.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624274_ESCUDO.jpg"
+   "RACING CLUB FERROL S.A.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624274_ESCUDO.jpg",
+   "SANTA CRUZ C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
+   "ORZÁN S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000881577_escudo_orzan.png"
   },
   "actas": {
    "1": {
@@ -7519,7 +7519,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-19T14:09"
+  "descargado": "2026-12-20T00:55"
  },
  {
   "id": "cadete-a",
@@ -11836,7 +11836,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-19T14:10"
+  "descargado": "2026-12-20T00:56"
  },
  {
   "id": "infantil-a-fem",
@@ -12387,7 +12387,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-19T18:24"
+  "descargado": "2026-12-20T00:56"
  },
  {
   "id": "senior-c-fem",
@@ -12424,12 +12424,12 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "CLUB XUVENTUDE DORNEDA",
-    "pts": 30,
-    "pj": 10,
-    "g": 10,
+    "pts": 33,
+    "pj": 11,
+    "g": 11,
     "e": 0,
     "p": 0,
-    "gf": 53,
+    "gf": 58,
     "gc": 4,
     "propio": false
    },
@@ -12568,12 +12568,12 @@ const EQUIPOS = [
    {
     "equipo": "S.D. TORDOIA \"B\"",
     "pts": 5,
-    "pj": 10,
+    "pj": 11,
     "g": 1,
     "e": 2,
-    "p": 7,
+    "p": 8,
     "gf": 7,
-    "gc": 39,
+    "gc": 44,
     "propio": false
    },
    {
@@ -13314,7 +13314,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-19T18:24"
+  "descargado": "2026-12-20T00:57"
  },
  {
   "id": "veteranos-a",
