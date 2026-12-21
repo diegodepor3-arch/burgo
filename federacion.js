@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-21T07:19";
+const ACTUALIZADO = "2026-12-21T17:56";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3406,13 +3406,24 @@ const EQUIPOS = [
   "clasificacion": [
    {
     "equipo": "CLUB DEPORTIVO NARON",
-    "pts": 34,
-    "pj": 12,
-    "g": 11,
+    "pts": 37,
+    "pj": 13,
+    "g": 12,
     "e": 1,
     "p": 0,
-    "gf": 46,
-    "gc": 9,
+    "gf": 54,
+    "gc": 12,
+    "propio": false
+   },
+   {
+    "equipo": "C.D. CARIÑO",
+    "pts": 28,
+    "pj": 13,
+    "g": 9,
+    "e": 1,
+    "p": 3,
+    "gf": 38,
+    "gc": 14,
     "propio": false
    },
    {
@@ -3427,69 +3438,58 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.D. CARIÑO",
+    "equipo": "C.C.R.D. PERLIO",
     "pts": 25,
-    "pj": 12,
+    "pj": 13,
     "g": 8,
     "e": 1,
-    "p": 3,
-    "gf": 37,
-    "gc": 14,
-    "propio": false
-   },
-   {
-    "equipo": "C.C.R.D. PERLIO",
-    "pts": 24,
-    "pj": 12,
-    "g": 8,
-    "e": 0,
     "p": 4,
-    "gf": 26,
-    "gc": 19,
+    "gf": 29,
+    "gc": 22,
     "propio": false
    },
    {
     "equipo": "BREXO LEMA S.D.",
-    "pts": 21,
-    "pj": 12,
-    "g": 7,
+    "pts": 24,
+    "pj": 13,
+    "g": 8,
     "e": 0,
     "p": 5,
-    "gf": 28,
+    "gf": 33,
     "gc": 17,
     "propio": false
    },
    {
     "equipo": "ORILLAMAR S.D.",
-    "pts": 13,
-    "pj": 12,
+    "pts": 14,
+    "pj": 13,
     "g": 4,
-    "e": 1,
+    "e": 2,
     "p": 7,
-    "gf": 13,
-    "gc": 25,
+    "gf": 16,
+    "gc": 28,
     "propio": false
    },
    {
     "equipo": "EIRÍS S.D.",
     "pts": 12,
-    "pj": 12,
+    "pj": 13,
     "g": 4,
     "e": 0,
-    "p": 8,
+    "p": 9,
     "gf": 19,
-    "gc": 35,
+    "gc": 40,
     "propio": false
    },
    {
     "equipo": "S.D. O VAL \"B\"",
     "pts": 12,
-    "pj": 12,
+    "pj": 13,
     "g": 4,
     "e": 0,
-    "p": 8,
+    "p": 9,
     "gf": 15,
-    "gc": 30,
+    "gc": 31,
     "propio": false
    },
    {
@@ -3506,12 +3506,12 @@ const EQUIPOS = [
    {
     "equipo": "SPORTING BURGO",
     "pts": 1,
-    "pj": 12,
+    "pj": 13,
     "g": 0,
     "e": 1,
-    "p": 11,
-    "gf": 6,
-    "gc": 68,
+    "p": 12,
+    "gf": 9,
+    "gc": 76,
     "propio": true
    }
   ],
@@ -3630,8 +3630,8 @@ const EQUIPOS = [
     "hora": "19:30",
     "local": true,
     "rival": "CLUB DEPORTIVO NARON",
-    "resultado": "",
-    "campo": "Campo de Fútbol Municipal A Lavandeira en Culleredo"
+    "resultado": "3-8",
+    "campo": ""
    },
    {
     "jornada": 14,
@@ -3640,7 +3640,7 @@ const EQUIPOS = [
     "local": false,
     "rival": "C.D. CARIÑO",
     "resultado": "",
-    "campo": ""
+    "campo": "Municipal De Cariño"
    },
    {
     "jornada": 15,
@@ -3682,16 +3682,16 @@ const EQUIPOS = [
   "competicion": "Femenina - Segunda División Galega · 1º Fase | Grupo 1 - Lgf 2ª Division Femenina",
   "urlClasificacion": "https://www.futgal.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=28156285&codcompeticion=26991144",
   "escudos": {
-   "UNION CAMPESTRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg",
-   "RACING CLUB FERROL S.A.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624274_ESCUDO.jpg",
-   "C.C.R.D. PERLIO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100833_Escudo_web_federacion.jpg",
-   "ORILLAMAR S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000941018_ESCUDO_OFICIAL_ORILLAMAR_SD_PRINCIPAL.jpg",
-   "S.D. O VAL \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001560714_ESCUDO_SD_O_VAL.jpg",
-   "C.D. CARIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011659270_48411824_2043299652430588_6385394562625437696_n.jpg",
-   "BREXO LEMA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100238_ESCUDO_JPG.jpg",
    "EIRÍS S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000934032_Eiris.png",
+   "RACING CLUB FERROL S.A.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001624274_ESCUDO.jpg",
+   "ORILLAMAR S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000941018_ESCUDO_OFICIAL_ORILLAMAR_SD_PRINCIPAL.jpg",
+   "BREXO LEMA S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100238_ESCUDO_JPG.jpg",
+   "CLUB DEPORTIVO NARON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000605087_C.D_Naron.png",
+   "C.C.R.D. PERLIO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100833_Escudo_web_federacion.jpg",
+   "C.D. CARIÑO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0011659270_48411824_2043299652430588_6385394562625437696_n.jpg",
    "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
-   "CLUB DEPORTIVO NARON": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000605087_C.D_Naron.png"
+   "S.D. O VAL \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001560714_ESCUDO_SD_O_VAL.jpg",
+   "UNION CAMPESTRE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg"
   },
   "actas": {
    "3": {
@@ -4365,6 +4365,56 @@ const EQUIPOS = [
     ],
     "rm": {},
     "id": "1485593"
+   },
+   "13": {
+    "t": [
+     "Ainhoa Calvo Tubío",
+     "Hadriana Rojo Tedin",
+     "Ines Riveiro Mariño",
+     "Celia García Boquete",
+     "Candela Sinde Vieites",
+     "Sheila Del Carmen Romero Gutiérrez",
+     "Uxia Veiga Brandariz",
+     "Alejandra Paz Sánchez",
+     "Diana Matos Rodríguez",
+     "Chenoa González Loureiro",
+     "Bianca Ventureira Loschiavo"
+    ],
+    "s": [
+     "Yeireny Camila Santana Asencio"
+    ],
+    "e": [
+     "Yeireny Camila Santana Asencio"
+    ],
+    "g": {
+     "Uxia Veiga Brandariz": 2,
+     "Sheila Del Carmen Romero Gutiérrez": 1
+    },
+    "a": [],
+    "r": [],
+    "d": {
+     "Ainhoa Calvo Tubío": 13,
+     "Hadriana Rojo Tedin": 2,
+     "Ines Riveiro Mariño": 3,
+     "Celia García Boquete": 4,
+     "Candela Sinde Vieites": 5,
+     "Sheila Del Carmen Romero Gutiérrez": 6,
+     "Uxia Veiga Brandariz": 7,
+     "Alejandra Paz Sánchez": 8,
+     "Diana Matos Rodríguez": 9,
+     "Chenoa González Loureiro": 10,
+     "Bianca Ventureira Loschiavo": 11,
+     "Yeireny Camila Santana Asencio": 12
+    },
+    "c": [
+     [
+      "Yeireny Camila Santana Asencio",
+      "Alejandra Paz Sánchez",
+      56
+     ]
+    ],
+    "rm": {},
+    "id": "1485599"
    }
   },
   "dorsales": {
@@ -4373,36 +4423,36 @@ const EQUIPOS = [
    "Uxia Veiga Brandariz": 3,
    "Laura Boedo Lago": 10,
    "Manuelita Olinda Tacure Godos": 11,
+   "Celia García Boquete": 4,
    "Nicole Castelo El Amrani": 9,
-   "Celia García Boquete": 2,
    "Lara Rodríguez Santos": 1,
+   "Alejandra Paz Sánchez": 8,
+   "Xeila Santomil Meitin": 2,
    "Marta Varela Catoira": 7,
    "Adriana Castro García": 14,
-   "Chenoa González Loureiro": 8,
-   "Candela Sinde Vieites": 4,
    "Yeireny Camila Santana Asencio": 12,
    "Sara Romero Castro": 15,
    "Sheila Del Carmen Romero Gutiérrez": 16,
-   "Alejandra Paz Sánchez": 13,
-   "Diana Matos Rodríguez": 17,
-   "Xeila Santomil Meitin": 18,
+   "Diana Matos Rodríguez": 13,
+   "Chenoa González Loureiro": 17,
+   "Candela Sinde Vieites": 18,
    "Manuela Blanco Casas": 19,
-   "Lucero Aymar De Las Mercedes Martínez Puyen": 20,
-   "Mariana Florez Cuero": 21,
-   "Uxia Bouzada Castiñeira": 22,
-   "Ainhoa Blanco González": 23,
-   "Hadriana Rojo Tedin": 24,
-   "Ines Riveiro Mariño": 25,
-   "Nuria Lema Tajes": 26,
-   "Adriana Pardo Rodríguez": 27,
-   "Bianca Ventureira Loschiavo": 28,
+   "Hadriana Rojo Tedin": 20,
+   "Ines Riveiro Mariño": 21,
+   "Lucero Aymar De Las Mercedes Martínez Puyen": 22,
+   "Mariana Florez Cuero": 23,
+   "Uxia Bouzada Castiñeira": 24,
+   "Ainhoa Blanco González": 25,
+   "Bianca Ventureira Loschiavo": 26,
+   "Nuria Lema Tajes": 27,
+   "Adriana Pardo Rodríguez": 28,
    "Carla Ojea Corzo": 29,
    "Maite Santiago Cendal": 30,
    "Nansy Suárez Isaac": 31,
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-20T12:29"
+  "descargado": "2026-12-21T17:54"
  },
  {
   "id": "juvenil-a",
@@ -5788,7 +5838,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-20T12:30"
+  "descargado": "2026-12-21T17:55"
  },
  {
   "id": "juvenil-b",
@@ -7672,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-20T12:30"
+  "descargado": "2026-12-21T17:55"
  },
  {
   "id": "cadete-a",
@@ -11408,7 +11458,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-20T12:29"
+  "descargado": "2026-12-21T17:54"
  },
  {
   "id": "prebenjamin-a",
@@ -11440,25 +11490,25 @@ const EQUIPOS = [
   "delegados": [],
   "clasificacion": [
    {
-    "equipo": "S.C.D. PASTORIZA",
-    "pts": 24,
-    "pj": 9,
+    "equipo": "MARINO C.F.",
+    "pts": 25,
+    "pj": 10,
     "g": 8,
-    "e": 0,
+    "e": 1,
     "p": 1,
-    "gf": 24,
-    "gc": 5,
+    "gf": 21,
+    "gc": 7,
     "propio": false
    },
    {
-    "equipo": "MARINO C.F.",
-    "pts": 22,
-    "pj": 9,
-    "g": 7,
-    "e": 1,
-    "p": 1,
-    "gf": 20,
-    "gc": 7,
+    "equipo": "S.C.D. PASTORIZA",
+    "pts": 24,
+    "pj": 10,
+    "g": 8,
+    "e": 0,
+    "p": 2,
+    "gf": 24,
+    "gc": 6,
     "propio": false
    },
    {
@@ -12116,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-20T12:30"
+  "descargado": "2026-12-21T17:56"
  },
  {
   "id": "infantil-a-fem",
