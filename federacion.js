@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-22T07:33";
+const ACTUALIZADO = "2026-12-22T21:28";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1816,7 +1816,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-22T00:32"
+  "descargado": "2026-12-22T21:28"
  },
  {
   "id": "senior-b",
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-22T00:33"
+  "descargado": "2026-12-22T21:28"
  },
  {
   "id": "cadete-a-fem",
@@ -7130,6 +7130,17 @@ const EQUIPOS = [
   ],
   "clasificacion": [
    {
+    "equipo": "ORZÁN S.D.",
+    "pts": 21,
+    "pj": 8,
+    "g": 7,
+    "e": 0,
+    "p": 1,
+    "gf": 68,
+    "gc": 6,
+    "propio": false
+   },
+   {
     "equipo": "VICTORIA C.F.",
     "pts": 19,
     "pj": 7,
@@ -7138,17 +7149,6 @@ const EQUIPOS = [
     "p": 0,
     "gf": 44,
     "gc": 3,
-    "propio": false
-   },
-   {
-    "equipo": "ORZÁN S.D.",
-    "pts": 18,
-    "pj": 7,
-    "g": 6,
-    "e": 0,
-    "p": 1,
-    "gf": 58,
-    "gc": 6,
     "propio": false
    },
    {
@@ -7231,12 +7231,12 @@ const EQUIPOS = [
    {
     "equipo": "SANTA CRUZ C.F.",
     "pts": 5,
-    "pj": 7,
+    "pj": 8,
     "g": 1,
     "e": 2,
-    "p": 4,
+    "p": 5,
     "gf": 6,
-    "gc": 19,
+    "gc": 29,
     "propio": false
    },
    {
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-21T17:55"
+  "descargado": "2026-12-22T21:27"
  },
  {
   "id": "cadete-a",
@@ -8226,14 +8226,14 @@ const EQUIPOS = [
    "ATL. CERCEDENSE": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000892398_escudo_en_negro.jpg",
    "C.C.D. CURTIS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000940968_20211003_102818.jpg",
    "SADA C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000931604_Sada_CF_escudo_FUTGAL.png",
-   "ATLETICO SAN PEDRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
-   "C.F. OZACESURAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001117000_ESCUDO_BUENO_RECTIFICADO.jpg",
    "A.D. CULLEREDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
    "OLIMPICO C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
    "SANTA CRUZ C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000901695_EscudoSantaExpandido_002.jpg",
    "S.D. BREXO LEMA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001100238_ESCUDO_JPG.jpg",
    "UNION CAMPESTRE F.C.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg",
-   "ONCE CABALLEROS C.F": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg"
+   "ONCE CABALLEROS C.F": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
+   "ATLETICO SAN PEDRO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
+   "C.F. OZACESURAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001117000_ESCUDO_BUENO_RECTIFICADO.jpg"
   },
   "actas": {
    "3": {
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-22T00:33"
+  "descargado": "2026-12-22T21:28"
  },
  {
   "id": "infantil-a",
@@ -12166,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-21T17:56"
+  "descargado": "2026-12-22T21:27"
  },
  {
   "id": "infantil-a-fem",
@@ -12717,7 +12717,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-22T00:32"
+  "descargado": "2026-12-22T21:28"
  },
  {
   "id": "senior-c-fem",
