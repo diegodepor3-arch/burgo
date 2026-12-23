@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-22T21:28";
+const ACTUALIZADO = "2026-12-23T02:19";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-22T07:31"
+  "descargado": "2026-12-23T02:18"
  },
  {
   "id": "senior-a-fem",
@@ -4452,7 +4452,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-22T07:32"
+  "descargado": "2026-12-23T02:18"
  },
  {
   "id": "juvenil-a",
@@ -10324,7 +10324,7 @@ const EQUIPOS = [
    "Abraham Matteo Abeleira Da Silva": 22,
    "Cristian Briciu Comsa": 23
   },
-  "descargado": "2026-12-22T07:32"
+  "descargado": "2026-12-23T02:18"
  },
  {
   "id": "alevin-a",
@@ -10857,7 +10857,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-22T00:34"
+  "descargado": "2026-12-23T02:17"
  },
  {
   "id": "benjamin-a",
@@ -13685,7 +13685,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-22T00:33"
+  "descargado": "2026-12-23T02:17"
  },
  {
   "id": "veteranos-a",
@@ -14034,7 +14034,7 @@ const EQUIPOS = [
    {
     "jornada": 15,
     "fecha": "2027-01-09",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "PORTAZGO S.D.",
     "resultado": "",
@@ -14043,7 +14043,7 @@ const EQUIPOS = [
    {
     "jornada": 16,
     "fecha": "2027-01-16",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "LICEO DE MONELOS S.D.",
     "resultado": "",
@@ -14061,7 +14061,7 @@ const EQUIPOS = [
    {
     "jornada": 18,
     "fecha": "2027-01-30",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "CEDEIRA S.D.",
     "resultado": "",
@@ -14079,7 +14079,7 @@ const EQUIPOS = [
    {
     "jornada": 20,
     "fecha": "2027-02-20",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "C.D. SIGRAS",
     "resultado": "",
@@ -14097,7 +14097,7 @@ const EQUIPOS = [
    {
     "jornada": 22,
     "fecha": "2027-03-06",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "U.D. NARAHIO",
     "resultado": "",
@@ -14124,7 +14124,7 @@ const EQUIPOS = [
    {
     "jornada": 25,
     "fecha": "2027-04-03",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "OZA DE LOS RÍOS",
     "resultado": "",
@@ -14142,7 +14142,7 @@ const EQUIPOS = [
    {
     "jornada": 27,
     "fecha": "2027-04-17",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "C.C.D. CURTIS",
     "resultado": "",
@@ -14160,7 +14160,7 @@ const EQUIPOS = [
    {
     "jornada": 29,
     "fecha": "2027-05-01",
-    "hora": "",
+    "hora": "18:00",
     "local": true,
     "rival": "SPORTING CAMBRE AS TRAVESAS",
     "resultado": "",
@@ -14872,6 +14872,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-22T07:32"
+  "descargado": "2026-12-23T02:19"
  }
 ];
