@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-23T08:54";
+const ACTUALIZADO = "2026-12-23T16:38";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-23T02:18"
+  "descargado": "2026-12-23T16:38"
  },
  {
   "id": "senior-a-fem",
@@ -4452,7 +4452,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-23T02:18"
+  "descargado": "2026-12-23T16:38"
  },
  {
   "id": "juvenil-a",
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-22T21:28"
+  "descargado": "2026-12-23T16:37"
  },
  {
   "id": "infantil-a",
@@ -10857,7 +10857,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-23T02:17"
+  "descargado": "2026-12-23T16:37"
  },
  {
   "id": "benjamin-a",
@@ -12717,7 +12717,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-22T21:28"
+  "descargado": "2026-12-23T16:37"
  },
  {
   "id": "senior-c-fem",
@@ -13685,7 +13685,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-23T02:17"
+  "descargado": "2026-12-23T16:38"
  },
  {
   "id": "veteranos-a",
