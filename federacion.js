@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-24T02:38";
+const ACTUALIZADO = "2026-12-24T10:20";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-23T16:38"
+  "descargado": "2026-12-24T10:20"
  },
  {
   "id": "senior-a-fem",
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-23T08:54"
+  "descargado": "2026-12-24T10:18"
  },
  {
   "id": "cadete-a-fem",
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-23T16:37"
+  "descargado": "2026-12-24T10:19"
  },
  {
   "id": "infantil-a",
@@ -10857,7 +10857,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-23T16:37"
+  "descargado": "2026-12-24T10:19"
  },
  {
   "id": "benjamin-a",
@@ -11612,13 +11612,13 @@ const EQUIPOS = [
    },
    {
     "equipo": "SPORTING BURGO",
-    "pts": 0,
-    "pj": 9,
+    "pts": 5,
+    "pj": 0,
     "g": 0,
-    "e": 0,
-    "p": 9,
-    "gf": 1,
-    "gc": 34,
+    "e": 9,
+    "p": 5,
+    "gf": 34,
+    "gc": 3,
     "propio": true
    }
   ],
@@ -12166,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-23T08:53"
+  "descargado": "2026-12-24T10:18"
  },
  {
   "id": "infantil-a-fem",
@@ -12717,7 +12717,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-23T16:37"
+  "descargado": "2026-12-24T10:19"
  },
  {
   "id": "senior-c-fem",
