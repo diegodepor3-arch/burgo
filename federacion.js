@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-23T16:38";
+const ACTUALIZADO = "2026-12-24T02:38";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1816,7 +1816,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-23T08:53"
+  "descargado": "2026-12-24T02:38"
  },
  {
   "id": "senior-b",
@@ -5838,7 +5838,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-23T08:52"
+  "descargado": "2026-12-24T02:37"
  },
  {
   "id": "juvenil-b",
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-23T08:53"
+  "descargado": "2026-12-24T02:38"
  },
  {
   "id": "cadete-a",
@@ -9293,17 +9293,6 @@ const EQUIPOS = [
     "propio": false
    },
    {
-    "equipo": "C.F. BATALLADOR S.D.",
-    "pts": 25,
-    "pj": 12,
-    "g": 8,
-    "e": 1,
-    "p": 3,
-    "gf": 58,
-    "gc": 20,
-    "propio": false
-   },
-   {
     "equipo": "VICTORIA C.F. \"C\"",
     "pts": 25,
     "pj": 12,
@@ -9337,6 +9326,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.F. BATALLADOR S.D.",
+    "pts": 22,
+    "pj": 12,
+    "g": 7,
+    "e": 1,
+    "p": 4,
+    "gf": 54,
+    "gc": 23,
+    "propio": false
+   },
+   {
     "equipo": "OZA JUVENIL S.D. \"B\"",
     "pts": 21,
     "pj": 12,
@@ -9348,6 +9348,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.D. CIUDAD",
+    "pts": 18,
+    "pj": 12,
+    "g": 6,
+    "e": 0,
+    "p": 6,
+    "gf": 26,
+    "gc": 29,
+    "propio": false
+   },
+   {
     "equipo": "A. C. RUEIRO",
     "pts": 15,
     "pj": 12,
@@ -9356,17 +9367,6 @@ const EQUIPOS = [
     "p": 7,
     "gf": 46,
     "gc": 75,
-    "propio": false
-   },
-   {
-    "equipo": "C.D. CIUDAD",
-    "pts": 15,
-    "pj": 12,
-    "g": 5,
-    "e": 0,
-    "p": 7,
-    "gf": 23,
-    "gc": 33,
     "propio": false
    },
    {
@@ -10324,7 +10324,7 @@ const EQUIPOS = [
    "Abraham Matteo Abeleira Da Silva": 22,
    "Cristian Briciu Comsa": 23
   },
-  "descargado": "2026-12-23T02:18"
+  "descargado": "2026-12-24T02:36"
  },
  {
   "id": "alevin-a",
@@ -11458,7 +11458,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-23T08:52"
+  "descargado": "2026-12-24T02:37"
  },
  {
   "id": "prebenjamin-a",
@@ -14872,6 +14872,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-23T02:19"
+  "descargado": "2026-12-24T02:37"
  }
 ];
