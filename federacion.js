@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-25T17:45";
+const ACTUALIZADO = "2026-12-25T22:53";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1816,7 +1816,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-24T22:51"
+  "descargado": "2026-12-25T22:52"
  },
  {
   "id": "senior-b",
@@ -6275,8 +6275,6 @@ const EQUIPOS = [
   "escudos": {
    "RELÁMPAGO S.D. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000894509_Escudo.PNG",
    "A.D. CULLEREDO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
-   "U.D. JUVENIL DE ALMEIRAS \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000809377_IMG-20191007-WA0003.jpg",
-   "UNION CAMPESTRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg",
    "A.D. LICEO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000798377_Logo_Liceo_FONDO_BLANCO_sin_margen.jpg",
    "S.C.D. PASTORIZA": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000001134_O_NOSO_ESCUDO_2.jpg",
    "C.D. CIUDAD \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001223589_CD_CIUDAD_TR_2.png",
@@ -6286,7 +6284,9 @@ const EQUIPOS = [
    "CLUB DE FÚTBOL BATALLADOR S.D.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000918106_ESCUDO_.jpg",
    "MARINO C.F. \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801995_Escudo_Marino_en_color.jpg",
    "ATLETICO PERILLO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000034822_ESCUDO_PERILLO.jpg",
-   "A.D. CRISTO REY": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001837770_ESCUDO_NARANJA_SIN_FONDO.png"
+   "A.D. CRISTO REY": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0001837770_ESCUDO_NARANJA_SIN_FONDO.png",
+   "U.D. JUVENIL DE ALMEIRAS \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000809377_IMG-20191007-WA0003.jpg",
+   "UNION CAMPESTRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000645928_escudo_grande_(1).jpg"
   },
   "actas": {
    "1": {
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-24T22:52"
+  "descargado": "2026-12-25T22:53"
  },
  {
   "id": "cadete-a-fem",
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-24T22:52"
+  "descargado": "2026-12-25T22:53"
  },
  {
   "id": "cadete-a",
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-24T22:52"
+  "descargado": "2026-12-25T22:53"
  },
  {
   "id": "infantil-a",
@@ -11458,7 +11458,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-24T17:44"
+  "descargado": "2026-12-25T22:52"
  },
  {
   "id": "prebenjamin-a",
@@ -14872,6 +14872,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-24T17:44"
+  "descargado": "2026-12-25T22:52"
  }
 ];
