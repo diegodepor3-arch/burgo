@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-25T22:53";
+const ACTUALIZADO = "2026-12-26T02:59";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-25T17:44"
+  "descargado": "2026-12-26T02:59"
  },
  {
   "id": "senior-a-fem",
@@ -10857,7 +10857,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-24T22:53"
+  "descargado": "2026-12-26T02:59"
  },
  {
   "id": "benjamin-a",
@@ -12166,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-24T22:52"
+  "descargado": "2026-12-26T02:58"
  },
  {
   "id": "infantil-a-fem",
@@ -12717,7 +12717,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-25T17:43"
+  "descargado": "2026-12-26T02:59"
  },
  {
   "id": "senior-c-fem",
