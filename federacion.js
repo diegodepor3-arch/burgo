@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-26T09:56";
+const ACTUALIZADO = "2026-12-26T20:54";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-26T02:59"
+  "descargado": "2026-12-26T20:54"
  },
  {
   "id": "senior-a-fem",
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-25T22:53"
+  "descargado": "2026-12-26T20:52"
  },
  {
   "id": "cadete-a-fem",
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-25T22:53"
+  "descargado": "2026-12-26T20:53"
  },
  {
   "id": "cadete-a",
@@ -7823,24 +7823,24 @@ const EQUIPOS = [
    },
    {
     "equipo": "MARINO C.F.",
-    "pts": 21,
-    "pj": 11,
-    "g": 7,
+    "pts": 24,
+    "pj": 12,
+    "g": 8,
     "e": 0,
     "p": 4,
-    "gf": 37,
-    "gc": 24,
+    "gf": 39,
+    "gc": 25,
     "propio": false
    },
    {
     "equipo": "A.D. CRISTO REY \"B\"",
     "pts": 18,
-    "pj": 11,
+    "pj": 12,
     "g": 6,
     "e": 0,
-    "p": 5,
-    "gf": 31,
-    "gc": 37,
+    "p": 6,
+    "gf": 32,
+    "gc": 39,
     "propio": false
    },
    {
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-25T22:53"
+  "descargado": "2026-12-26T20:53"
  },
  {
   "id": "infantil-a",
@@ -12166,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-26T02:58"
+  "descargado": "2026-12-26T20:53"
  },
  {
   "id": "infantil-a-fem",
@@ -14872,6 +14872,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-25T22:52"
+  "descargado": "2026-12-26T20:52"
  }
 ];
