@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-29T01:54";
+const ACTUALIZADO = "2026-12-29T18:00";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2026-12-28T17:47"
+  "descargado": "2026-12-29T18:00"
  },
  {
   "id": "senior-a-fem",
@@ -7198,12 +7198,23 @@ const EQUIPOS = [
    {
     "equipo": "S.D.RAPIDO NEDA",
     "pts": 11,
-    "pj": 7,
+    "pj": 8,
     "g": 3,
     "e": 2,
-    "p": 2,
+    "p": 3,
     "gf": 8,
-    "gc": 8,
+    "gc": 11,
+    "propio": false
+   },
+   {
+    "equipo": "OZA JUVENIL S.D.",
+    "pts": 10,
+    "pj": 8,
+    "g": 3,
+    "e": 1,
+    "p": 4,
+    "gf": 17,
+    "gc": 17,
     "propio": false
    },
    {
@@ -7215,17 +7226,6 @@ const EQUIPOS = [
     "p": 5,
     "gf": 14,
     "gc": 31,
-    "propio": false
-   },
-   {
-    "equipo": "OZA JUVENIL S.D.",
-    "pts": 7,
-    "pj": 7,
-    "g": 2,
-    "e": 1,
-    "p": 4,
-    "gf": 14,
-    "gc": 17,
     "propio": false
    },
    {
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2026-12-28T17:47"
+  "descargado": "2026-12-29T18:00"
  },
  {
   "id": "cadete-a",
@@ -10324,7 +10324,7 @@ const EQUIPOS = [
    "Abraham Matteo Abeleira Da Silva": 22,
    "Cristian Briciu Comsa": 23
   },
-  "descargado": "2026-12-28T06:26"
+  "descargado": "2026-12-29T17:58"
  },
  {
   "id": "alevin-a",
@@ -11458,7 +11458,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-28T06:26"
+  "descargado": "2026-12-29T17:59"
  },
  {
   "id": "prebenjamin-a",
@@ -13685,7 +13685,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-28T17:46"
+  "descargado": "2026-12-29T17:59"
  },
  {
   "id": "veteranos-a",
@@ -14872,6 +14872,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-28T17:46"
+  "descargado": "2026-12-29T17:59"
  }
 ];
