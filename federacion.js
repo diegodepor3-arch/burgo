@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-29T18:00";
+const ACTUALIZADO = "2026-12-30T06:21";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1816,7 +1816,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2026-12-29T01:52"
+  "descargado": "2026-12-30T06:20"
  },
  {
   "id": "senior-b",
@@ -4452,7 +4452,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-28T17:48"
+  "descargado": "2026-12-30T06:20"
  },
  {
   "id": "juvenil-a",
@@ -5838,7 +5838,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-29T01:53"
+  "descargado": "2026-12-30T06:21"
  },
  {
   "id": "juvenil-b",
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-28T17:47"
+  "descargado": "2026-12-30T06:20"
  },
  {
   "id": "infantil-a",
@@ -10340,6 +10340,7 @@ const EQUIPOS = [
    "Benjamin Adrián Cano Zapata",
    "Leo Armando Cao Alonso",
    "Clara De Leon Martínez",
+   "Ismael El Badri Rojo",
    "Gabriel Franco Franchino",
    "Lois García Dobarro",
    "Matias Alejandro Lameiro Sánchez",
@@ -10857,7 +10858,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-29T01:53"
+  "descargado": "2026-12-30T06:21"
  },
  {
   "id": "benjamin-a",
@@ -12166,7 +12167,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2026-12-29T01:52"
+  "descargado": "2026-12-30T06:21"
  },
  {
   "id": "infantil-a-fem",
