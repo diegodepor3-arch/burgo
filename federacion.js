@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2026-12-30T06:21";
+const ACTUALIZADO = "2026-12-30T15:08";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-29T01:54"
+  "descargado": "2026-12-30T15:06"
  },
  {
   "id": "cadete-a-fem",
@@ -10324,7 +10324,7 @@ const EQUIPOS = [
    "Abraham Matteo Abeleira Da Silva": 22,
    "Cristian Briciu Comsa": 23
   },
-  "descargado": "2026-12-29T17:58"
+  "descargado": "2026-12-30T15:07"
  },
  {
   "id": "alevin-a",
@@ -11091,10 +11091,10 @@ const EQUIPOS = [
    "A.D. CULLEREDO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000804791_LOGO_A.D.C.png",
    "SPORTING CAMBRE \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000801589_ESCUDO_ESPORTING_CAMBRE.jpg",
    "ONCE CABALLEROS C.F.": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000601679_ONCECAB.jpg",
-   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
-   "U.D.J. ALMEIRAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000809377_IMG-20191007-WA0003.jpg",
    "OLIMPICO C.F. \"C\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000867912_escudo_federaci_n.jpg",
-   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg"
+   "SPORTING BURGO": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000803631_IMG-20190719-WA0017.jpg",
+   "ATLETICO SAN PEDRO \"B\"": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000808127_San_Pedro.jpg",
+   "U.D.J. ALMEIRAS": "https://rfgf.filesnovanet.es/pnfg/pimg/Clubes/00100_0000809377_IMG-20191007-WA0003.jpg"
   },
   "actas": {
    "1": {
@@ -11459,7 +11459,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2026-12-29T17:59"
+  "descargado": "2026-12-30T15:07"
  },
  {
   "id": "prebenjamin-a",
@@ -12718,7 +12718,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2026-12-29T01:53"
+  "descargado": "2026-12-30T15:06"
  },
  {
   "id": "senior-c-fem",
@@ -13686,7 +13686,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2026-12-29T17:59"
+  "descargado": "2026-12-30T15:07"
  },
  {
   "id": "veteranos-a",
@@ -14873,6 +14873,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-29T17:59"
+  "descargado": "2026-12-30T15:08"
  }
 ];
