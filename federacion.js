@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-01T00:33";
+const ACTUALIZADO = "2027-01-01T08:17";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -4452,7 +4452,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2026-12-31T10:52"
+  "descargado": "2027-01-01T08:15"
  },
  {
   "id": "juvenil-a",
@@ -5838,7 +5838,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2026-12-31T18:43"
+  "descargado": "2027-01-01T08:16"
  },
  {
   "id": "juvenil-b",
@@ -7093,7 +7093,7 @@ const EQUIPOS = [
    "Pablo Casais Domínguez": 22,
    "Pablo López López": 23
   },
-  "descargado": "2026-12-31T18:44"
+  "descargado": "2027-01-01T08:16"
  },
  {
   "id": "cadete-a-fem",
@@ -9218,7 +9218,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2026-12-31T18:43"
+  "descargado": "2027-01-01T08:16"
  },
  {
   "id": "infantil-a",
@@ -10858,7 +10858,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2026-12-31T18:44"
+  "descargado": "2027-01-01T08:17"
  },
  {
   "id": "benjamin-a",
@@ -14874,6 +14874,6 @@ const EQUIPOS = [
    "Evaristo Lareo Arias": 29,
    "Carlos Martínez Simo": 20
   },
-  "descargado": "2026-12-31T10:51"
+  "descargado": "2027-01-01T08:15"
  }
 ];
