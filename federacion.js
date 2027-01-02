@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-02T03:29";
+const ACTUALIZADO = "2027-01-02T11:29";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -7746,7 +7746,6 @@ const EQUIPOS = [
    "Cristian Muñoz Barbosa",
    "Martín Naveira Castro",
    "Alejandro Nimo Gheorge",
-   "Enzo Gabriel Ochoa Solano",
    "Óscar Otero Mariño",
    "Eric Otero Tomé",
    "David Xin Pazos Rodríguez",
@@ -7833,6 +7832,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "C.F. OZACESURAS",
+    "pts": 20,
+    "pj": 12,
+    "g": 6,
+    "e": 2,
+    "p": 4,
+    "gf": 30,
+    "gc": 34,
+    "propio": false
+   },
+   {
     "equipo": "A.D. CRISTO REY \"B\"",
     "pts": 18,
     "pj": 12,
@@ -7841,17 +7851,6 @@ const EQUIPOS = [
     "p": 6,
     "gf": 32,
     "gc": 39,
-    "propio": false
-   },
-   {
-    "equipo": "C.F. OZACESURAS",
-    "pts": 17,
-    "pj": 11,
-    "g": 5,
-    "e": 2,
-    "p": 4,
-    "gf": 28,
-    "gc": 33,
     "propio": false
    },
    {
@@ -7879,12 +7878,12 @@ const EQUIPOS = [
    {
     "equipo": "A.D. CULLEREDO",
     "pts": 10,
-    "pj": 11,
+    "pj": 12,
     "g": 3,
     "e": 1,
-    "p": 7,
-    "gf": 20,
-    "gc": 33,
+    "p": 8,
+    "gf": 21,
+    "gc": 35,
     "propio": false
    },
    {
@@ -9218,7 +9217,7 @@ const EQUIPOS = [
    "Óscar Otero Mariño": 25,
    "Enzo Gabriel Ochoa Solano": 26
   },
-  "descargado": "2027-01-01T08:16"
+  "descargado": "2027-01-02T11:28"
  },
  {
   "id": "infantil-a",
@@ -10324,7 +10323,7 @@ const EQUIPOS = [
    "Abraham Matteo Abeleira Da Silva": 22,
    "Cristian Briciu Comsa": 23
   },
-  "descargado": "2027-01-01T16:45"
+  "descargado": "2027-01-02T11:29"
  },
  {
   "id": "alevin-a",
@@ -10858,7 +10857,7 @@ const EQUIPOS = [
    "Josue Miguel Moucot Cabeza": 3,
    "Gael Mosquera Brea": 10
   },
-  "descargado": "2027-01-01T08:17"
+  "descargado": "2027-01-02T11:28"
  },
  {
   "id": "benjamin-a",
@@ -11459,7 +11458,7 @@ const EQUIPOS = [
    "Ismael López Fernández": 17,
    "Breogan Rojo Tedin": 19
   },
-  "descargado": "2027-01-01T16:45"
+  "descargado": "2027-01-02T11:29"
  },
  {
   "id": "prebenjamin-a",
@@ -12167,7 +12166,7 @@ const EQUIPOS = [
    "Dame Seck": 10,
    "Roi González Martínez": 13
   },
-  "descargado": "2027-01-01T16:44"
+  "descargado": "2027-01-02T11:28"
  },
  {
   "id": "infantil-a-fem",
@@ -12718,7 +12717,7 @@ const EQUIPOS = [
    "Carlota Abad Medrano": 22,
    "Sara Martins Alves": 23
   },
-  "descargado": "2027-01-01T16:44"
+  "descargado": "2027-01-02T11:29"
  },
  {
   "id": "senior-c-fem",
