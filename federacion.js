@@ -1,5 +1,5 @@
 // GENERADO por actualizar.py desde futgal.es. No editar a mano.
-const ACTUALIZADO = "2027-01-02T11:29";
+const ACTUALIZADO = "2027-01-02T18:23";
 const EQUIPOS = [
  {
   "id": "senior-a",
@@ -1816,7 +1816,7 @@ const EQUIPOS = [
    "Álvaro Soto Ferreiro": 20,
    "Pablo Veira Canzobre": 21
   },
-  "descargado": "2027-01-01T16:46"
+  "descargado": "2027-01-02T18:22"
  },
  {
   "id": "senior-b",
@@ -3371,7 +3371,7 @@ const EQUIPOS = [
    "Pablo Estraviz Freire": 24,
    "Diego Silva Tain": 25
   },
-  "descargado": "2027-01-02T03:28"
+  "descargado": "2027-01-02T18:22"
  },
  {
   "id": "senior-a-fem",
@@ -4452,7 +4452,7 @@ const EQUIPOS = [
    "Noa Vieites Cancelo": 32,
    "Tamara Fuentes Rabuñal": 33
   },
-  "descargado": "2027-01-02T03:28"
+  "descargado": "2027-01-02T18:23"
  },
  {
   "id": "juvenil-a",
@@ -4511,6 +4511,17 @@ const EQUIPOS = [
     "propio": false
    },
    {
+    "equipo": "ONCE CABALLEROS C.F.",
+    "pts": 23,
+    "pj": 13,
+    "g": 7,
+    "e": 2,
+    "p": 4,
+    "gf": 26,
+    "gc": 22,
+    "propio": false
+   },
+   {
     "equipo": "SANTA CRUZ C.F.",
     "pts": 22,
     "pj": 12,
@@ -4552,17 +4563,6 @@ const EQUIPOS = [
     "p": 4,
     "gf": 36,
     "gc": 32,
-    "propio": false
-   },
-   {
-    "equipo": "ONCE CABALLEROS C.F.",
-    "pts": 20,
-    "pj": 12,
-    "g": 6,
-    "e": 2,
-    "p": 4,
-    "gf": 22,
-    "gc": 19,
     "propio": false
    },
    {
@@ -4623,12 +4623,12 @@ const EQUIPOS = [
    {
     "equipo": "ATLETICO SAN PEDRO",
     "pts": 9,
-    "pj": 12,
+    "pj": 13,
     "g": 2,
     "e": 3,
-    "p": 7,
-    "gf": 18,
-    "gc": 23,
+    "p": 8,
+    "gf": 21,
+    "gc": 27,
     "propio": false
    },
    {
@@ -5838,7 +5838,7 @@ const EQUIPOS = [
    "Luca Sebastián Seoane Torres": 26,
    "Pablo Casais Domínguez": 27
   },
-  "descargado": "2027-01-02T03:29"
+  "descargado": "2027-01-02T18:23"
  },
  {
   "id": "juvenil-b",
@@ -7722,7 +7722,7 @@ const EQUIPOS = [
    "Emma Álvarez": 17,
    "Candela Sinde Vieites": 18
   },
-  "descargado": "2027-01-02T03:28"
+  "descargado": "2027-01-02T18:23"
  },
  {
   "id": "cadete-a",
@@ -13685,7 +13685,7 @@ const EQUIPOS = [
    "Sara Romero Castro": 13,
    "Lara Rodríguez Santos": 15
   },
-  "descargado": "2027-01-01T16:45"
+  "descargado": "2027-01-02T18:22"
  },
  {
   "id": "veteranos-a",
